@@ -112,7 +112,7 @@ const INSIGHT_BODY_WORDS: Record<string, number> = {
   'boutique-website-besides-renderings': 510,
   'how-long-sell-out-20-40-unit-condo': 605,
   'what-sales-team-should-know-before-calling': 535,
-  'keep-pre-construction-buyers-from-backing-out': 553,
+  'keep-pre-construction-buyers-from-backing-out': 1198,
   'why-construction-lenders-care-about-presales': 1073,
   'how-fast-pre-sell-construction-loan-draw': 574,
   'sell-last-units-pre-construction-condo': 568,
@@ -435,23 +435,46 @@ export const INSIGHTS: InsightArticle[] = [
     tag: 'During the build',
     h1: 'How to keep pre-construction buyers from backing out during the build',
     description:
-      'A reserved buyer still has to live through the build. They stay if they can come back to their unit (live price, live availability) and a sales team that already knows which one. A PDF from week one will not hold them.',
+      'A reserved buyer still has to live through the build. They stay if they can reopen their unit at live price, follow-up did not die after night one, and the sales team already knows which one. A PDF from week one will not hold them.',
     answer:
-      'A buyer who reserved in month one still has to live through the build. They stay if they can come back to their unit (live price, live availability) and a sales team that already knows which one. A PDF from the first week will not hold them. A cancellation is another month of the loan.',
+      'A reserved buyer still has to live through the build. They stay if they can reopen their unit at live price, follow-up did not die after night one, and the sales team already knows which one. A PDF from week one will not hold them. A walk-away in the qualifying count is a hole in the draw.',
     datePublished: '2026-10-11',
-    dateModified: '2026-11-12',
+    dateModified: '2026-11-29',
+    ctaLead: 'If a cancellation slips the draw, those months are already on the loan.',
+    ctaTitle: 'What does a hole in the presale line cost you?',
+    takeaways: [
+      'A Florida reservation deposit refunds on written request. It is not a qualifying contract.',
+      'A walk-away that was in the qualifying count is a hole in the dollar line, not a free retry.',
+      'Hold them with the live unit, follow-up that did not stop, and a sales team that already knows which one.',
+    ],
+    sources: [
+      {
+        label: 'Florida Statutes § 718.503 (2025), Developer disclosure prior to sale; voidability',
+        url: 'https://www.flsenate.gov/Laws/Statutes/2025/718.503',
+        note: 'A Florida residential condo purchase contract is voidable for 15 days after the buyer executes it and receives the documents the developer must deliver. Any purported waiver of that right has no effect. That is the first window, not the whole build. Opened 2026-11-29.',
+      },
+      {
+        label: 'Florida Statutes § 718.202 (2025), Sales or reservation deposits prior to closing',
+        url: 'https://www.flsenate.gov/Laws/Statutes/2025/718.202',
+        note: 'Reservation deposits sit in escrow and are refunded in full, without qualification, on written request. If a buyer properly terminates a purchase contract, escrowed funds go back to the buyer. A reservation is not a qualifying presale. Opened 2026-11-29.',
+      },
+    ],
     faqs: [
       {
         q: 'How to keep pre-construction buyers from backing out during the build?',
-        a: 'Their unit stays on the site. Live price, still open. Follow-up does not stop after the first night. The sales team already knows which unit before they call. A PDF from week one will not hold them.',
+        a: 'Their unit stays on the site. Live price, still open. Follow-up does not stop after the first night. The sales team already knows which unit before they call. A PDF from week one will not hold them. A walk-away that was in the qualifying count is a hole in the draw.',
       },
       {
         q: 'Is same-night follow-up enough to hold them through the build?',
         a: 'It starts the picture. The months of the build still need the live unit and a sales team that knows which one. Follow-up that dies after night one is how they go cold in month four.',
       },
       {
-        q: 'What does a cancellation cost on a boutique construction loan?',
-        a: 'You spend the month again. On a typical boutique $10M–$15M loan at about 8%, monthly interest is loan × rate ÷ 12. about $67k–$100k. A walk-away that was in the 50–70% revenue count is a hole in the draw.',
+        q: 'Do Florida condo buyers have a right to cancel after they sign?',
+        a: 'Yes, for a window. A Florida residential condo contract is voidable for 15 days after the buyer executes it and receives the required documents. A reservation deposit is refunded in full on written request. The months after that window closes are not a statute. They are whether they can still reopen their unit.',
+      },
+      {
+        q: 'What does a cancellation do to the construction-loan presale count?',
+        a: 'A walk-away that was in the qualifying count is a hole in the dollar line. Subtract those contract prices from the qualifying sum and compare what is left to the lender percent times sell-out. Two walked contracts can put you back under a line you already briefed as hit.',
       },
     ],
   },
