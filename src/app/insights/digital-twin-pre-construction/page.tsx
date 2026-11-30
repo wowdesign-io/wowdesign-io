@@ -62,8 +62,13 @@ export default function Page() {
       </p>
       <h2>Why the distinction costs money</h2>
       <p>
-        If a buyer cannot tell which unit is open, they wait. Waiting is extra months. On a typical boutique $10M–$15M construction loan at about 8%, monthly interest is loan × rate ÷ 12. about $67k–$100k to the bank, plus ads and ops that keep running until units are gone. See{' '}
-        <a href="/insights/construction-loan-extra-month">how much an extra month costs</a>.
+        If a buyer cannot tell which unit is open, they wait. Waiting is extra months before you hit{' '}
+        <a href="/insights/construction-loan-presale-requirement">
+          the construction lender&apos;s presale line
+        </a>
+        . On a typical boutique $10M–$15M construction loan at about 8%, monthly interest is loan ×
+        rate ÷ 12. about $67k–$100k to the bank, plus ads and ops that keep running until units are
+        gone. See <a href="/insights/construction-loan-extra-month">how much an extra month costs</a>.
       </p>
       <p>
         A live buyer-site glimpse of a twin in a real project: demo.wowdesign.io. For what three extra months cost on a typical boutique loan, see{' '}

@@ -171,7 +171,7 @@ export default function SiteChrome({
                       <img src="/images/wow-design-color-logo-dark.svg" loading="lazy" alt="" className="footer-logo-image" />
                     </a>
                     <p className="footer-description-text">
-                      We build the website, the digital twin, and the automated follow-up system — so boutique developers keep $400k+ by selling out faster.
+                      We build the website, the digital twin, and the automated follow-up system so boutique developers keep $400k+ by selling out faster.
                     </p>
                   </div>
                 </div>
@@ -215,7 +215,7 @@ export default function SiteChrome({
                       <div className="text-block">
                         🎉 <strong className="text-color-white">You’re in!</strong>
                         <br />
-                        Expect insights, growth tips, and behind-the-scenes tactics — landing right in your inbox soon.
+                        Expect insights, growth tips, and behind-the-scenes tactics landing right in your inbox soon.
                       </div>
                     </div>
                     <div className="error-message w-form-fail">

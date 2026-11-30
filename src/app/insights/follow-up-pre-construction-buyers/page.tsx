@@ -64,8 +64,14 @@ export default function Page() {
       </p>
       <h2>What delay costs</h2>
       <p>
-        Cold buyers stretch sell-out. Extra months of a typical boutique construction loan are about $67k–$100k a month to the bank. Method:{' '}
-        <a href="/insights/construction-loan-extra-month">loan × rate ÷ 12</a>, plus marketing that keeps running until the last unit is gone. Three extra months of interest alone on a $12M loan at 8% is $240k before you add burn.
+        Cold buyers stretch sell-out and can open a hole in{' '}
+        <a href="/insights/construction-loan-presale-requirement">
+          the construction lender&apos;s presale line
+        </a>
+        . Extra months of a typical boutique construction loan are about $67k–$100k a month to the
+        bank. Method: <a href="/insights/construction-loan-extra-month">loan × rate ÷ 12</a>, plus
+        marketing that keeps running until the last unit is gone. Three extra months of interest
+        alone on a $12M loan at 8% is $240k before you add burn.
       </p>
       <p>
         Follow-up does not replace the twin or the website. It is what happens after the buyer already picked something. If there was nothing to pick, there is nothing useful to send. If there was something to pick and nothing went out that night, you paid for the look and then let them go cold. The night they showed interest is the only cheap window. Monday is a new sale.
