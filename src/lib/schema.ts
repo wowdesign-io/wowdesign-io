@@ -12,7 +12,7 @@ export function organizationGraph() {
         name: 'wowdesign',
         legalName: 'wowdesign LLC',
         description:
-          'We build the website, the digital twin, and the automated follow-up system — so boutique developers keep $400k+ by selling out faster.',
+          'We build the website, the digital twin, and the automated follow-up system so boutique developers keep $400k+ by selling out faster.',
         url: SITE,
         email: 'info@wowdesign.io',
         logo: { '@type': 'ImageObject', url: LOGO },

@@ -112,9 +112,9 @@ const INSIGHT_BODY_WORDS: Record<string, number> = {
   'boutique-website-besides-renderings': 510,
   'how-long-sell-out-20-40-unit-condo': 605,
   'what-sales-team-should-know-before-calling': 535,
-  'keep-pre-construction-buyers-from-backing-out': 1198,
+  'keep-pre-construction-buyers-from-backing-out': 901,
   'why-construction-lenders-care-about-presales': 1073,
-  'how-fast-pre-sell-construction-loan-draw': 574,
+  'how-fast-pre-sell-construction-loan-draw': 791,
   'sell-last-units-pre-construction-condo': 568,
   'what-counts-qualifying-presale-construction-loan': 530,
 }
@@ -185,7 +185,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'In pre-construction sales, a digital twin is the live building a buyer can walk on their phone before a brick is laid. Every unit. Live price. Live availability. Architects often mean a BIM model for the build. That is a different job.',
     datePublished: '2026-09-08',
-    dateModified: '2026-10-20',
+    dateModified: '2026-11-30',
     faqs: [
       {
         q: 'Is a digital twin the same as a 3D rendering?',
@@ -210,7 +210,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'Follow-up is what happens after a buyer shows interest. The same night, not Monday. They should get the unit they looked at, not a generic pack. During the build they need that unit to still be there. Your sales team should already know which one before they call.',
     datePublished: '2026-09-08',
-    dateModified: '2026-10-20',
+    dateModified: '2026-11-30',
     faqs: [
       {
         q: 'When should follow-up go out after a unit request?',
@@ -231,11 +231,11 @@ export const INSIGHTS: InsightArticle[] = [
     tag: 'Presale',
     h1: 'How many units do you need to pre-sell before a construction lender funds?',
     description:
-      'US construction lenders commonly want 50–70% of project revenue under qualifying contracts before they fund. That is not a unit count, and not Fannie Mae’s 50% test for unit-buyer mortgages.',
+      'US construction lenders commonly want 50–70% of project revenue under qualifying contracts before they fund. That is a dollar line, not a unit count, and not Fannie Mae’s 50% test for unit-buyer mortgages.',
     answer:
-      'US construction lenders commonly want 50–70% of project revenue under contract before they fund. Count dollars from contracts the lender will take, not a round unit count, and not a reservation without a deposit. Fannie Mae’s 50% conveyed or under-contract test is about unit-buyer mortgages. It is not the construction draw.',
+      'US construction lenders commonly want 50–70% of project revenue under qualifying contracts before they fund. Count dollars from contracts the lender will take, not a round unit count. Fannie Mae’s 50% conveyed or under-contract test is for unit-buyer mortgages. It is not the construction draw.',
     datePublished: '2026-09-08',
-    dateModified: '2026-11-08',
+    dateModified: '2026-11-30',
     ctaLead: 'If the dollar line is still open, those months are already on the loan.',
     ctaTitle: 'Run the months against your construction loan.',
     takeaways: [
@@ -263,20 +263,20 @@ export const INSIGHTS: InsightArticle[] = [
     ],
     faqs: [
       {
+        q: 'How many units do you need to pre-sell before a construction lender funds?',
+        a: 'Enough that qualifying contracts cover the percent of project revenue on your term sheet. Many US lenders look for roughly 50–70% of revenue. That is a dollar line, not a unit count. Your sheet is the number that counts.',
+      },
+      {
         q: 'What is the typical presale percentage for a construction loan in Florida?',
         a: 'Many Florida construction lenders still look for roughly 50–70% of revenue under contract. Your term sheet is the number that counts. The range is a market pattern, not a statute.',
       },
       {
         q: 'Is Fannie Mae’s 50% the same test as a construction lender’s presale?',
-        a: 'No. Fannie’s 50% is share of units conveyed or under contract to principal-residence or second-home purchasers, so unit-buyers can get those mortgages. The project or phase must also be substantially complete. Construction lenders want a share of project revenue under qualifying contracts. Keep them separate.',
+        a: 'No. Fannie’s 50% is share of units conveyed or under contract to principal-residence or second-home purchasers, so unit-buyers can get those mortgages. Construction lenders want a share of project revenue under qualifying contracts. Keep them separate.',
       },
       {
         q: 'Can you hit 50% of units and still miss the construction draw?',
         a: 'Yes. If cheaper units sell first, unit count runs ahead of revenue. Illustrative: 14 studios at $400k on a $14.4M sell-out is 50% of a 28-unit stack and only 39% of revenue. Convert the lender percent to dollars, then map the stack.',
-      },
-      {
-        q: 'What counts as a qualifying presale for a construction loan?',
-        a: 'Usually a binding purchase contract with a deposit the lender will recognize, not a reservation or a letter of intent. Related-party and bulk contracts are often excluded. Ask the lender in writing. The 50–70% line is percent of revenue from those contracts, not a unit count.',
       },
     ],
   },
@@ -289,7 +289,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'A virtual showroom for pre-construction is the sales gallery on the website. Buyers walk floors and pick a unit from their phone with live price and availability. Follow-up runs so your sales team only calls people who are ready.',
     datePublished: '2026-09-08',
-    dateModified: '2026-10-20',
+    dateModified: '2026-11-30',
     faqs: [
       {
         q: 'How does a virtual showroom work for pre-construction sales?',
@@ -439,24 +439,24 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'A reserved buyer still has to live through the build. They stay if they can reopen their unit at live price, follow-up did not die after night one, and the sales team already knows which one. A PDF from week one will not hold them. A walk-away in the qualifying count is a hole in the draw.',
     datePublished: '2026-10-11',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     ctaLead: 'If a cancellation slips the draw, those months are already on the loan.',
     ctaTitle: 'What does a hole in the presale line cost you?',
     takeaways: [
       'A Florida reservation deposit refunds on written request. It is not a qualifying contract.',
-      'A walk-away that was in the qualifying count is a hole in the dollar line, not a free retry.',
+      'A walk-away in the qualifying count is a hole in the dollar line, not a free retry.',
       'Hold them with the live unit, follow-up that did not stop, and a sales team that already knows which one.',
     ],
     sources: [
       {
         label: 'Florida Statutes § 718.503 (2025), Developer disclosure prior to sale; voidability',
         url: 'https://www.flsenate.gov/Laws/Statutes/2025/718.503',
-        note: 'A Florida residential condo purchase contract is voidable for 15 days after the buyer executes it and receives the documents the developer must deliver. Any purported waiver of that right has no effect. That is the first window, not the whole build. Opened 2026-11-29.',
+        note: 'A Florida residential condo purchase contract is voidable for 15 days after the buyer executes it and receives the required documents. Waiver has no effect. That is the first window, not the whole build. Opened 2026-11-29.',
       },
       {
         label: 'Florida Statutes § 718.202 (2025), Sales or reservation deposits prior to closing',
         url: 'https://www.flsenate.gov/Laws/Statutes/2025/718.202',
-        note: 'Reservation deposits sit in escrow and are refunded in full, without qualification, on written request. If a buyer properly terminates a purchase contract, escrowed funds go back to the buyer. A reservation is not a qualifying presale. Opened 2026-11-29.',
+        note: 'Reservation deposits sit in escrow and refund in full on written request. A reservation is not a qualifying presale. Opened 2026-11-29.',
       },
     ],
     faqs: [
@@ -534,13 +534,38 @@ export const INSIGHTS: InsightArticle[] = [
     description:
       'Pace to the draw is remaining qualifying revenue divided by months left on the term sheet. Not a units-per-month sticker from another building. Convert the lender percent to dollars, then to contracts they will count.',
     answer:
-      'You do not need a published units-per-month rate. You need qualifying contracts, at the prices in your stack, fast enough to hit the lender\'s share of project revenue before the window on the term sheet closes. Convert the percent to dollars, then to contracts they will count. Soft holds do not count.',
+      'Pace to the draw is remaining qualifying revenue divided by months left on the term sheet. Convert the lender percent to dollars, keep only contracts they will count, then divide by months left. Soft holds do not count. A units-per-month sticker from another building is a guess.',
     datePublished: '2026-10-20',
-    dateModified: '2026-11-12',
+    dateModified: '2026-11-30',
+    ctaLead: 'If the monthly pace is slipping, those months are already on the loan.',
+    ctaTitle: 'What does a slipped draw month cost you?',
+    takeaways: [
+      'Pace is remaining qualifying dollars ÷ months left on the sheet, not a units-per-month sticker.',
+      'Convert the lender percent to a dollar line, then filter contracts they will count.',
+      'Illustrative: 50% of a $12M sell-out with six months left is about $1M a month in qualifying contracts.',
+    ],
+    pullQuote: 'Pace is remaining qualifying dollars divided by months left, not a unit count.',
+    workedExample: {
+      title: 'Illustrative: dollar pace',
+      rows: [
+        '$12M sell-out. Lender line: 50% = $6M in qualifying contracts.',
+        'Six months left on the sheet. Pace = $6M ÷ 6 = $1M a month.',
+        'If $2.4M is already in, remaining = $3.6M. Pace = $600k a month.',
+        'At $520k mid-floor prices, $1M a month is about two qualifying contracts.',
+      ],
+      note: 'Illustrative arithmetic. Method: (presale percent × project revenue − qualifying revenue already in) ÷ months left.',
+    },
+    sources: [
+      {
+        label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
+        url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
+        note: 'Presale and unit-release requirements, and bona fide commitments with meaningful deposits. Soft holds are not that. Opened 2026-11-30.',
+      },
+    ],
     faqs: [
       {
         q: 'How fast do you need to pre-sell to hit a construction loan draw?',
-        a: 'Fast enough that qualifying contracts, at the prices in your stack, hit the lender\'s share of project revenue before the window on the term sheet closes. Convert the percent to dollars, then to contracts they will count. Soft holds do not count.',
+        a: 'Fast enough that qualifying contracts, at the prices in your stack, hit the lender’s share of project revenue before the window on the term sheet closes. Convert the percent to dollars, then to contracts they will count. Soft holds do not count.',
       },
       {
         q: 'Can you use a units-per-month absorption rate?',
@@ -548,7 +573,11 @@ export const INSIGHTS: InsightArticle[] = [
       },
       {
         q: 'How do you convert the presale percent into a monthly pace?',
-        a: 'Take the percent on your term sheet, multiply by project sell-out revenue, keep only contracts the lender will count, then divide by months left. Example: 50% of a $12M sell-out is $6M. Six months left is about $1M a month in qualifying contracts.',
+        a: 'Take the percent on your term sheet, multiply by project sell-out revenue, keep only contracts the lender will count, then divide remaining dollars by months left. Example: 50% of a $12M sell-out is $6M. Six months left is about $1M a month in qualifying contracts.',
+      },
+      {
+        q: 'Is the draw pace the same as selling out?',
+        a: 'No. The draw pace is the first clock: qualifying revenue so the lender funds. Selling out is the last unit. Both clocks burn extra months if they slip.',
       },
     ],
   },

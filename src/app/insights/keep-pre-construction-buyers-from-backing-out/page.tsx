@@ -53,10 +53,9 @@ export default function Page() {
       <p>
         Even after they sign, a Florida residential condo contract is voidable for 15 days after
         the buyer executes it and receives the documents the developer must deliver. Any purported
-        waiver of that right has no effect. That is the first window, by statute. It is not the
-        whole build. The months after that window closes are whether they still want a unit they
-        cannot walk. Price moved. A unit they liked went on hold. A new building opened down the
-        street. If they cannot reopen 4B at today&apos;s price, they will reopen someone else&apos;s.
+        waiver of that right has no effect. That is the first window, by statute. The months after
+        that window closes are whether they still want a unit they cannot walk. If they cannot
+        reopen 4B at today&apos;s price, they will reopen someone else&apos;s.
       </p>
       <h2>Will a PDF from week one hold them until occupancy?</h2>
       <p>
@@ -107,17 +106,13 @@ export default function Page() {
         </a>{' '}
         for that percent. A walk-away that was in that count is a hole in the dollar line. You
         spend the month again: ads, the sales team&apos;s time, and interest on the loan while that
-        unit sits. You also re-sell a unit you thought you had. On a boutique stack that is not a
-        rounding error. Two walked contracts can put you back under the line you already briefed
-        as hit.
+        unit sits. Two walked contracts can put you back under the line you already briefed as hit.
       </p>
       <p>
         A construction lender will count a presale when the commitment is binding and the deposit
-        is money they will recognize. A list of names is not that. A reservation that refunds on
-        request is not that. If the contract terminates under its terms, Florida escrow sends the
-        deposit back to the buyer. The qualifying count moves with the money. Ask the lender in
-        writing which cancellations drop out before you tell the sales team you are still on pace.
-        See{' '}
+        is money they will recognize. A reservation that refunds on request is not that. If the
+        contract terminates under its terms, Florida escrow sends the deposit back to the buyer.
+        The qualifying count moves with the money. See{' '}
         <a href="/insights/why-construction-lenders-care-about-presales">
           why construction lenders care about presales
         </a>{' '}
@@ -171,45 +166,16 @@ export default function Page() {
         </svg>
         <figcaption>
           Illustrative $12M sell-out with a 50% line at $6M. Twelve qualifying contracts at $6.24M
-          sit over the line. Two $520k walk-aways leave $5.20M. The draw waits. Method: remaining
-          qualifying revenue = prior qualifying sum minus walked contract prices.
+          sit over the line. Two $520k walk-aways leave $5.20M. Method: remaining qualifying =
+          prior qualifying sum minus walked contract prices.
         </figcaption>
       </figure>
-      <div className="features-typography-card insights-callout insights-worked-example">
-        <div className="features-typography-card-single">
-          <h3>Worked example (illustrative numbers)</h3>
-          <ol>
-            <li>$12,000,000 sell-out. Lender line: 50% of revenue under qualifying contracts = $6,000,000.</li>
-            <li>Twelve qualifying contracts total $6,240,000. You think you are over the line.</li>
-            <li>Two buyers walk. Their contracts were $520,000 each. Hole = $1,040,000.</li>
-            <li>Remaining qualifying revenue = $5,200,000. You are $800,000 under the line. The draw waits.</li>
-            <li>Method: remaining qualifying = prior qualifying sum − walked contract prices. Soft holds were never in the sum.</li>
-          </ol>
-          <p>
-            Illustrative arithmetic. Your term sheet is the percent that counts. A walk-away that
-            was in the qualifying count is a hole in the draw. Size extra months on your loan if
-            that line slips. See{' '}
-            <a href="/insights/construction-loan-extra-month">how much an extra month costs</a> for
-            the interest method.
-          </p>
-        </div>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/Features-Card-Shape-Top-Left.svg" loading="lazy" alt="" className="features-typography-card-shape top-left" />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/Features-Card-Shape-Top-Right.svg" loading="lazy" alt="" className="features-typography-card-shape top-right" />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/Features-Card-Shape-Bottom-Left.svg" loading="lazy" alt="" className="features-typography-card-shape bottom-left" />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/Features-Card-Shape-Bottom-Right.svg" loading="lazy" alt="" className="features-card-shape-bottom-right" />
-      </div>
       <h2>What has to stay live every month of the build?</h2>
       <p>
         Three things, every month, until occupancy. Their unit stays on the site at live price and
         live availability. Follow-up does not die after night one. The sales team already knows
         which unit, whether it is still open, and whether they came back. If any of those three
-        goes dark, you are re-selling a unit you thought you had. Same-night follow-up starts the
-        picture. The months of the build still need the live unit. A sequence that stops after the
-        first email is how they go cold in month four.
+        goes dark, you are re-selling a unit you thought you had.
       </p>
       <p>
         Hitting the draw early and then sitting with leftover units is still extra months. That is
@@ -217,28 +183,13 @@ export default function Page() {
         <a href="/insights/how-long-sell-out-20-40-unit-condo">
           how long a 20–40 unit sell-out takes
         </a>
-        . A cancellation in month four hits both clocks: the dollar line you already counted, and
-        the last-unit clock after the lender funds. For leftover views after the first wave, see{' '}
+        . A cancellation in month four hits both clocks. For leftover views after the first wave,
+        see{' '}
         <a href="/insights/sell-last-units-pre-construction-condo">
           how you sell the last units in a pre-construction condo
         </a>
-        . The hold through the build is the live unit, not a new PDF of floors that already closed.
-      </p>
-      <h2>How do you size a cancellation without guessing units per month?</h2>
-      <p>
-        Do not size a walk-away from a units-per-month sticker copied from another building. Convert
-        the walked contracts to dollars. Subtract them from the qualifying sum. Compare what is
-        left to the lender percent times sell-out. If you drop under the line, the draw waits and
-        those months run on your loan. The interest method lives on{' '}
-        <a href="/insights/construction-loan-extra-month">how much an extra month costs</a>. This
-        page&apos;s job is the hole: you re-sell a unit you thought you had, and the qualifying
-        count moves with the money.
-      </p>
-      <p>
-        Give them their unit to reopen every month of the build. Follow-up that did not stop. A
-        sales team that already knows which one. If a cancellation slips the draw, run the
-        calculator on your loan. That is extra months you thought you were done paying, not a
-        units-per-month guess from a different city.
+        . Give them their unit to reopen every month of the build. If a cancellation slips the
+        draw, run the calculator on your loan.
       </p>
     </InsightsArticle>
   )

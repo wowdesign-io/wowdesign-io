@@ -58,8 +58,14 @@ export default function Page() {
       </table></div>
       <h2>Why this is money</h2>
       <p>
-        Buyers who cannot tell which unit is open wait. Waiting is extra months of the construction loan. On a typical boutique $10M–$15M loan at about 8%, monthly interest is loan × rate ÷ 12. about $67k–$100k to the bank, plus ads and ops that keep running until units are gone. See{' '}
-        <a href="/insights/construction-loan-extra-month">how much an extra month costs</a>. A showroom that lets them commit earlier is how those months come off.
+        Buyers who cannot tell which unit is open wait. Waiting is extra months before you hit{' '}
+        <a href="/insights/construction-loan-presale-requirement">
+          how many units you need to pre-sell before a construction lender funds
+        </a>
+        . On a typical boutique $10M–$15M loan at about 8%, monthly interest is loan × rate ÷ 12.
+        about $67k–$100k to the bank, plus ads and ops that keep running until units are gone. See{' '}
+        <a href="/insights/construction-loan-extra-month">how much an extra month costs</a>. A
+        showroom that lets them commit earlier is how those months come off.
       </p>
       <p>
         A live buyer-site glimpse: demo.wowdesign.io. Run the calculator on your loan if you want your month, not the range.

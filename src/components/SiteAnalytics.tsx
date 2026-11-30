@@ -127,15 +127,20 @@ export default function SiteAnalytics() {
   }
 
   function fireCalculate() {
-    var results = document.getElementById('wwd-results');
-    if (!results) return;
-    if (results.style.display === 'none' || results.getAttribute('hidden') !== null) return;
-    if (results.getAttribute('data-wwd-ga-calc-fired')) return;
-    results.setAttribute('data-wwd-ga-calc-fired', '1');
+    if (window.__wwdCalcFired) return;
     var loanEl = document.getElementById('wwd-loan');
     var monthsEl = document.getElementById('wwd-months');
+    var loan = cleanNum(loanEl && loanEl.value);
+    if (!loan) return;
+    var results = document.getElementById('wwd-results');
+    if (results && results.getAttribute('data-wwd-ga-calc-fired')) {
+      window.__wwdCalcFired = true;
+      return;
+    }
+    window.__wwdCalcFired = true;
+    if (results) results.setAttribute('data-wwd-ga-calc-fired', '1');
     track('calculator_calculate', {
-      loan_amount_bucket: loanBucket(cleanNum(loanEl && loanEl.value)),
+      loan_amount_bucket: loanBucket(loan),
       months_delay: parseInt(monthsEl && monthsEl.value, 10) || 0
     });
   }
@@ -187,10 +192,17 @@ export default function SiteAnalytics() {
 
   document.addEventListener('click', function (e) {
     var t = e.target;
-    if (!t || !t.closest || !t.closest('#wwd-gate-btn')) return;
-    setTimeout(fireCalculate, 0);
-    setTimeout(fireCalculate, 250);
-    setTimeout(fireCalculate, 1000);
+    if (!t || !t.closest) return;
+    if (t.closest('#wwd-calc-btn')) {
+      setTimeout(fireCalculate, 0);
+      setTimeout(fireCalculate, 250);
+      return;
+    }
+    if (t.closest('#wwd-gate-btn')) {
+      setTimeout(fireCalculate, 0);
+      setTimeout(fireCalculate, 250);
+      setTimeout(fireCalculate, 1000);
+    }
   }, true);
 
   function watchResults() {
