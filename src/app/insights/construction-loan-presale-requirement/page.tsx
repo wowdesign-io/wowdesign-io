@@ -4,11 +4,22 @@ import { getInsight } from '@/lib/insights'
 import { SITE } from '@/lib/site'
 
 const article = getInsight('construction-loan-presale-requirement')
+const url = `${SITE}/insights/${article.slug}`
 
 export const metadata: Metadata = {
   title: article.h1,
   description: article.description,
-  alternates: { canonical: `${SITE}/insights/${article.slug}` },
+  alternates: { canonical: url },
+  openGraph: {
+    title: article.h1,
+    description: article.description,
+    url,
+    type: 'article',
+  },
+  twitter: {
+    title: article.h1,
+    description: article.description,
+  },
 }
 
 export default function Page() {
