@@ -151,7 +151,7 @@ export default function CarryCostCalculatorPage() {
                     <p>Buyers pick a unit tonight. Your sales team only calls people who are ready. That is how extra months come off. After you run the number, book a demo if you want CRM, what the sales team sees, and follow-up.</p>
                     <p>
                       <a href="/insights/construction-loan-extra-month">How much an extra month of a construction loan costs</a>
-                      {" — "}
+                      {'. '}
                       <a href="/insights">all Insights</a>.
                     </p>
                   </div>
@@ -171,7 +171,7 @@ export default function CarryCostCalculatorPage() {
               <div className="footer-information-single">
                 <div className="footer-logo-description">
                   <a href="/" className="footer-logo-link-block w-inline-block"><img src="/images/wow-design-color-logo-dark.svg" loading="lazy" alt="" className="footer-logo-image" /></a>
-                  <p className="footer-description-text">We build the website, the digital twin, and the automated follow-up system — so boutique developers keep $400k+ by selling out faster.</p>
+                  <p className="footer-description-text">We build the website, the digital twin, and the automated follow-up system so boutique developers keep $400k+ by selling out faster.</p>
                 </div>
               </div>
               <div className="footer-information-details">
@@ -191,7 +191,7 @@ export default function CarryCostCalculatorPage() {
                     <div className="footer-form-input-field-button"><input className="footer-form-input-field is-1 w-input" maxLength={256} name="nl_first_name" data-name="nl_first_name" placeholder="First Name" type="text" id="nl_first_name" required /><input className="footer-form-input-field w-input" maxLength={256} name="nl_email" data-name="nl_email" placeholder="Email" type="email" id="nl_email" required /><input type="submit" data-wait="" className="footer-form-submit-button w-button" value="" /></div>
                   </form>
                   <div className="success-message w-form-done">
-                    <div className="text-block">🎉 <strong className="text-color-white">You’re in!</strong><br />Expect insights, growth tips, and behind-the-scenes tactics — landing right in your inbox soon.</div>
+                    <div className="text-block">🎉 <strong className="text-color-white">You’re in!</strong><br />Expect insights, growth tips, and behind-the-scenes tactics landing right in your inbox soon.</div>
                   </div>
                   <div className="error-message w-form-fail">
                     <div className="newsletter-error">Oops! Something went wrong while submitting the form.</div>
