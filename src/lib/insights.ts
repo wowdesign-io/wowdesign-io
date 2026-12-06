@@ -110,7 +110,7 @@ const INSIGHT_BODY_WORDS: Record<string, number> = {
   'sell-pre-construction-condos-faster': 453,
   'virtual-showroom-pre-construction': 465,
   'boutique-website-besides-renderings': 510,
-  'how-long-sell-out-20-40-unit-condo': 605,
+  'how-long-sell-out-20-40-unit-condo': 1242,
   'what-sales-team-should-know-before-calling': 535,
   'keep-pre-construction-buyers-from-backing-out': 901,
   'why-construction-lenders-care-about-presales': 1073,
@@ -385,15 +385,46 @@ export const INSIGHTS: InsightArticle[] = [
     tag: 'Timeline',
     h1: 'How long does it take to sell out a 20–40 unit condo building?',
     description:
-      'There is no honest single month-count for every 20–40 unit condo. Time two clocks: 50–70% of revenue under contract so the lender funds, then the last unit so the loan comes off. Extra months are about $67k–$100k of interest on a typical boutique loan.',
+      'There is no honest single month-count for every 20–40 unit condo. Time two clocks: 50–70% of revenue under qualifying contracts so the lender funds, then the last unit so the loan comes off. Extra months are the scoreboard, not a units-per-month sticker from another building.',
     answer:
-      'There is no honest single month-count for every 20–40 unit condo. Price, location, and whether buyers can commit before a sales office exists all move it. Time two clocks: the lender’s 50–70% under contract, then the last unit. Extra months cost about $67k–$100k in interest on a typical boutique loan.',
+      'There is no honest single month-count for every 20–40 unit condo. Price, location, and whether buyers can commit before a sales office exists all move it. Time two clocks: the lender’s 50–70% of revenue under qualifying contracts, then the last unit. Extra months are the scoreboard. A units-per-month sticker from another building is a guess.',
     datePublished: '2026-09-20',
-    dateModified: '2026-11-12',
+    dateModified: '2026-12-06',
+    ctaLead: 'If either clock is slipping, those months are already on the loan.',
+    ctaTitle: 'What do extra sell-out months cost on your numbers?',
+    takeaways: [
+      'Two clocks: qualifying revenue so the lender funds, then the last unit.',
+      'There is no honest month-count sticker for every 20–40 unit building.',
+      'Leftover revenue after the draw is still months on the loan.',
+    ],
+    pullQuote: 'Selling out is two clocks. Hitting the draw is not the last unit.',
+    workedExample: {
+      title: 'Illustrative: two clocks on a $14.4M stack',
+      rows: [
+        '28-unit boutique stack. Sell-out revenue $14.4M. Lender line: 60% = $8.64M in qualifying contracts.',
+        'Clock 1 hits in month 8: $8.64M is in. The lender funds. Leftover = $14.4M × 40% = $5.76M still open.',
+        'Clock 2, the last unit, lands in month 14. Six months after the draw are still extra months on the loan.',
+        'Method: leftover after the draw = sell-out revenue × (1 − lender percent). Then time those leftover dollars, not a units-per-month sticker.',
+      ],
+      note: 'Illustrative arithmetic. Your term sheet is the percent that counts. Size extra months from your loan, not from this example.',
+    },
+    sources: [
+      {
+        label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
+        url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
+        note: 'Presale and unit-release requirements, bona fide commitments with meaningful deposits, and limits on unsold speculative units. Construction lenders underwrite how fast that project will sell. They do not take a generic monthly sticker as the plan. Opened 2026-12-06.',
+      },
+      {
+        label:
+          'Fannie Mae Selling Guide, Full Review: Additional Eligibility Requirements for Units in New and Newly Converted Condo Projects',
+        url: 'https://selling-guide.fanniemae.com/sel/b4-2.2-03/full-review-additional-eligibility-requirements-units-new-and-newly-converted-condo-projects',
+        note: 'At least 50% of units conveyed or under contract to principal-residence or second-home purchasers. That test is for unit-buyer mortgages, not the construction draw and not sell-out. Opened 2026-12-06.',
+      },
+    ],
     faqs: [
       {
         q: 'How long does it take to sell out a 20–40 unit condo building?',
-        a: 'There is no honest single month-count. Time two clocks: 50–70% of revenue under contract so the lender funds, then the last unit. Extra months cost about $67k–$100k of interest on a typical boutique $10M–$15M loan at about 8%. Method: loan × rate ÷ 12.',
+        a: 'There is no honest single month-count. Time two clocks: 50–70% of revenue under qualifying contracts so the lender funds, then the last unit. Extra months are the scoreboard, not a units-per-month sticker from another building. Size those months from your loan.',
       },
       {
         q: 'What is the difference between the lender’s presale line and selling out?',
@@ -401,7 +432,11 @@ export const INSIGHTS: InsightArticle[] = [
       },
       {
         q: 'Can you use a published units-per-month rate instead?',
-        a: 'Not as a rule for your building. Comps in your submarket are evidence for your lender. A number copied from a different project is a guess. Use extra months of interest on your loan as the scoreboard. Run the calculator.',
+        a: 'Not as a rule for your building. Comps in your submarket are evidence for your lender. A number copied from a different project is a guess. Use extra months on your loan as the scoreboard. Run the calculator.',
+      },
+      {
+        q: 'What happens if you hit the draw and leftover units stall?',
+        a: 'The loan is still on. Leftover revenue after the draw is (1 − lender percent) × project sell-out. On an illustrative $14.4M sell-out with a 60% line, $5.76M is still open. Those leftover units still have a month count.',
       },
     ],
   },
