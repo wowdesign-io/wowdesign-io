@@ -26,13 +26,12 @@ export default function Page() {
   return (
     <InsightsArticle article={article}>
       <p>
-        A reservation in month one is not a closed unit at occupancy. The building is not there.
-        Between those two dates the buyer is living with a file, a competing project, and whatever
-        they last heard from you. If they cannot open their unit again, same stack number, live
-        price, still available, they start shopping the one that will let them. Same-night
-        follow-up starts the picture. See{' '}
-        <a href="/insights/follow-up-pre-construction-buyers">what follow-up should include</a>.
-        The call should already know the unit. See{' '}
+        A reservation in month one is not a closed unit at occupancy. Between those two dates the
+        buyer lives with a file, a competing project, and whatever they last heard from you. If they
+        cannot open their unit again, same stack number, live price, still available, they start
+        shopping the one that will let them. Same-night follow-up starts the picture. See{' '}
+        <a href="/insights/follow-up-pre-construction-buyers">what follow-up should include</a>. The
+        call should already know the unit. See{' '}
         <a href="/insights/what-sales-team-should-know-before-calling">
           what the sales team should know before they call
         </a>
@@ -70,7 +69,9 @@ export default function Page() {
       <p>
         The site has to answer the same three questions every time they come back: which unit, at
         what price, is it still open. That is the live building on the project website. See{' '}
-        <a href="/insights/digital-twin-pre-construction">what a digital twin is for pre-construction</a>
+        <a href="/insights/digital-twin-pre-construction">
+          what a digital twin is for pre-construction
+        </a>
         . If the only thing they have is the first PDF, they will use someone else&apos;s site to
         check.
       </p>
@@ -103,20 +104,19 @@ export default function Page() {
         The lender is watching dollars from contracts they will take, not a round unit count. See{' '}
         <a href="/insights/construction-loan-presale-requirement">
           how many units you need to pre-sell
-        </a>{' '}
-        for that percent. A walk-away that was in that count is a hole in the dollar line. You
-        spend the month again: ads, the sales team&apos;s time, and interest on the loan while that
-        unit sits. Two walked contracts can put you back under the line you already briefed as hit.
+        </a>
+        . A walk-away that was in that count is a hole in the dollar line. You spend the month
+        again: ads, the sales team&apos;s time, and interest while that unit sits. Two walked
+        contracts can put you back under a line you already briefed as hit.
       </p>
       <p>
-        A construction lender will count a presale when the commitment is binding and the deposit
-        is money they will recognize. A reservation that refunds on request is not that. If the
-        contract terminates under its terms, Florida escrow sends the deposit back to the buyer.
-        The qualifying count moves with the money. See{' '}
+        A lender counts a presale when the commitment is binding and the deposit is money they will
+        recognize. A reservation that refunds on request is not that. If the contract terminates,
+        Florida escrow returns the deposit. The qualifying count moves with the money. See{' '}
         <a href="/insights/why-construction-lenders-care-about-presales">
           why construction lenders care about presales
-        </a>{' '}
-        for leftover exposure on their book once they fund.
+        </a>
+        .
       </p>
       <blockquote className="insights-pull-quote">
         A walk-away that was in the qualifying count is a hole in the draw, not a free retry.
@@ -158,16 +158,12 @@ export default function Page() {
             $6M line. Two walked contracts at $520k each.
           </text>
           <text x="24" y="214" fill="#b8b8bc" fontSize="11" fontFamily="Inter, system-ui, sans-serif">
-            Method: remaining qualifying revenue = prior qualifying sum minus walked contract prices.
-          </text>
-          <text x="24" y="236" fill="#b8b8bc" fontSize="11" fontFamily="Inter, system-ui, sans-serif">
-            Compare that remainder to lender percent × sell-out. Soft holds were never in the sum.
+            Method: remaining qualifying = prior qualifying sum minus walked contract prices.
           </text>
         </svg>
         <figcaption>
-          Illustrative $12M sell-out with a 50% line at $6M. Twelve qualifying contracts at $6.24M
-          sit over the line. Two $520k walk-aways leave $5.20M. Method: remaining qualifying =
-          prior qualifying sum minus walked contract prices.
+          Illustrative $12M sell-out, 50% line at $6M. Twelve qualifying contracts at $6.24M. Two
+          $520k walk-aways leave $5.20M. Soft holds were never in the sum.
         </figcaption>
       </figure>
       <h2>What has to stay live every month of the build?</h2>

@@ -18,7 +18,7 @@ import { SITE } from '@/lib/site'
 import '@/app/how-it-works-headings.css'
 
 const HUB_INTRO =
-  'What construction lenders need, what an extra month costs, and how buyers stay through the build.'
+  'What construction lenders need, what an extra month costs, how buyers stay through the build, and interactive floor plan vs a PDF.'
 
 export const metadata: Metadata = {
   title: 'Insights',
@@ -101,6 +101,14 @@ export default function InsightsIndexPage() {
         <div className="spacer-xhuge"></div>
         <section id="insights" className="section features">
           <div className="container">
+            <div className="margin-bottom margin-large">
+              <p className="features-description-text">
+                Start with the lender line, the sell-out clocks, or how a buyer picks a unit. For
+                the floor-plan job itself, read{' '}
+                <a href="/insights/interactive-floor-plan-vs-pdf">interactive floor plan vs a PDF</a>
+                .
+              </p>
+            </div>
             <div className="features-content">
               {ROWS.map((pair) => (
                 <div
