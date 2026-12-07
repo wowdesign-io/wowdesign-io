@@ -68,7 +68,14 @@ export default function HowItWorksSection({
                     <div className="text-style-tagline">Step 1</div>
                     <h3 className="heading-style-h6">Buyers pick a unit tonight</h3>
                   </div>
-                  <p>From the buyer&apos;s phone — every floor, live price, live availability. Not just a PDF. No waiting until Monday.</p><img src="/images/Features-Card-Shape-Top-Left.svg" loading="lazy" alt="" className="process-card-top-element" /><img src="/images/Features-Card-Shape-Bottom-Right.svg" loading="lazy" alt="" className="process-card-bottom-element" />
+                  <p>
+                    From the buyer&apos;s phone — every floor, live price, live availability.{' '}
+                    <a href="/insights/interactive-floor-plan-vs-pdf">Not just a PDF</a>. No waiting
+                    until Monday.
+                  </p>
+                  <img src="/images/Features-Card-Shape-Top-Left.svg" loading="lazy" alt="" className="process-card-top-element" />
+                  <img src="/images/Features-Card-Shape-Bottom-Right.svg" loading="lazy" alt="" className="process-card-bottom-element" />
+               
                 </div>
                 <div id="w-node-_5bacbfb7-9f05-92dc-f68d-38ed810a661c-9046bfc6" className="layout237_item is-2">
                   <div className="margin-bottom margin-small">
