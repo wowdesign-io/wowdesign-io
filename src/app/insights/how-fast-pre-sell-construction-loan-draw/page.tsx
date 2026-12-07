@@ -122,8 +122,10 @@ export default function Page() {
       </p>
       <p>
         If buyers cannot pick a specific unit from their phone tonight, they wait. Waiting is how
-        that monthly pace slips. A slipped month is not a free retry on the sheet. The window is
-        still the window. The sequence that takes months off lives on{' '}
+        that monthly pace slips. A PDF will not fix the pace. An{' '}
+        <a href="/insights/interactive-floor-plan-vs-pdf">interactive floor plan versus a PDF</a>{' '}
+        will. A slipped month is not a free retry on the sheet. The sequence that takes months off
+        lives on{' '}
         <a href="/insights/sell-pre-construction-condos-faster">
           how to sell pre-construction condos faster
         </a>

@@ -103,18 +103,18 @@ export function insightsForHub(): InsightArticle[] {
 /** Body word counts from page.tsx (JSX stripped). Hub read time = body + answer + FAQs ÷ 200. */
 const INSIGHT_BODY_WORDS: Record<string, number> = {
   'construction-loan-extra-month': 983,
-  'construction-loan-presale-requirement': 925,
+  'construction-loan-presale-requirement': 747,
   'digital-twin-pre-construction': 492,
   'follow-up-pre-construction-buyers': 482,
   'interactive-floor-plan-vs-pdf': 454,
   'sell-pre-construction-condos-faster': 453,
   'virtual-showroom-pre-construction': 465,
   'boutique-website-besides-renderings': 510,
-  'how-long-sell-out-20-40-unit-condo': 1242,
-  'what-sales-team-should-know-before-calling': 535,
-  'keep-pre-construction-buyers-from-backing-out': 901,
+  'how-long-sell-out-20-40-unit-condo': 790,
+  'what-sales-team-should-know-before-calling': 749,
+  'keep-pre-construction-buyers-from-backing-out': 856,
   'why-construction-lenders-care-about-presales': 1073,
-  'how-fast-pre-sell-construction-loan-draw': 791,
+  'how-fast-pre-sell-construction-loan-draw': 803,
   'sell-last-units-pre-construction-condo': 568,
   'what-counts-qualifying-presale-construction-loan': 530,
 }
@@ -235,7 +235,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'US construction lenders commonly want 50–70% of project revenue under qualifying contracts before they fund. Count dollars from contracts the lender will take, not a round unit count. Fannie Mae’s 50% conveyed or under-contract test is for unit-buyer mortgages. It is not the construction draw.',
     datePublished: '2026-09-08',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-07',
     ctaLead: 'If the dollar line is still open, those months are already on the loan.',
     ctaTitle: 'Run the months against your construction loan.',
     takeaways: [
@@ -247,18 +247,18 @@ export const INSIGHTS: InsightArticle[] = [
     workedExample: {
       title: 'Illustrative: dollars, then units',
       rows: [
-        'Sell-out revenue $14.4M. Lender wants 60% under qualifying contracts. Line = $8.64M, not 17 of 28 units.',
-        '14 studios at $400k = $5.6M. That is 50% of a 28-unit stack and 39% of revenue. Missed the line.',
-        '4 penthouses at $900k plus 8 mid-floor at $520k = $7.76M. That is 43% of units and 54% of revenue. Still short.',
-        'Gap = $8.64M - $7.76M = $880k. About two more mid-floor contracts at $520k.',
+        'Sell-out $14.4M. Lender wants 60%. Line = $8.64M, not 17 of 28 units.',
+        '14 studios at $400k = $5.6M. Half the stack, 39% of revenue. Missed.',
+        '4 penthouses + 8 mid-floor = $7.76M. 43% of units, 54% of revenue. Still short.',
+        'Gap = $880k. About two more mid-floor contracts at $520k.',
       ],
-      note: 'Illustrative arithmetic. Method: (lender percent × sell-out revenue) − qualifying contract revenue already in. Then map leftover dollars onto units still open.',
+      note: 'Method: (lender percent × sell-out) − qualifying revenue already in. Then map leftover dollars to open units.',
     },
     sources: [
       {
-        label: 'Fannie Mae Selling Guide, Full Review for units in new and newly converted condo projects (08/05/2026)',
+        label: 'Fannie Mae Selling Guide B4-2.2-03, Full Review for new condo projects',
         url: 'https://selling-guide.fanniemae.com/sel/b4-2.2-03/full-review-additional-eligibility-requirements-units-new-and-newly-converted-condo-projects',
-        note: 'At least 50% of the total units in the project or subject legal phase must have been conveyed or be under contract for sale to principal-residence or second-home purchasers. The project or phase must be substantially complete. This is unit-buyer mortgage eligibility, not the construction draw. Construction-lender 50–70% of revenue remains a market pattern, not a statute.',
+        note: '50% conveyed or under contract to principal-residence or second-home purchasers. Unit-buyer mortgages, not the construction draw. Opened 2026-12-07.',
       },
     ],
     faqs: [
@@ -389,7 +389,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'There is no honest single month-count for every 20–40 unit condo. Price, location, and whether buyers can commit before a sales office exists all move it. Time two clocks: the lender’s 50–70% of revenue under qualifying contracts, then the last unit. Extra months are the scoreboard. A units-per-month sticker from another building is a guess.',
     datePublished: '2026-09-20',
-    dateModified: '2026-12-06',
+    dateModified: '2026-12-07',
     ctaLead: 'If either clock is slipping, those months are already on the loan.',
     ctaTitle: 'What do extra sell-out months cost on your numbers?',
     takeaways: [
@@ -401,24 +401,23 @@ export const INSIGHTS: InsightArticle[] = [
     workedExample: {
       title: 'Illustrative: two clocks on a $14.4M stack',
       rows: [
-        '28-unit boutique stack. Sell-out revenue $14.4M. Lender line: 60% = $8.64M in qualifying contracts.',
-        'Clock 1 hits in month 8: $8.64M is in. The lender funds. Leftover = $14.4M × 40% = $5.76M still open.',
-        'Clock 2, the last unit, lands in month 14. Six months after the draw are still extra months on the loan.',
-        'Method: leftover after the draw = sell-out revenue × (1 − lender percent). Then time those leftover dollars, not a units-per-month sticker.',
+        'Sell-out $14.4M. Lender line 60% = $8.64M in qualifying contracts.',
+        'Clock 1 hits in month 8. Leftover = $14.4M × 40% = $5.76M still open.',
+        'Clock 2, the last unit, lands in month 14. Six months after the draw still burn.',
+        'Method: leftover after the draw = sell-out × (1 − lender percent).',
       ],
-      note: 'Illustrative arithmetic. Your term sheet is the percent that counts. Size extra months from your loan, not from this example.',
+      note: 'Illustrative. Your term sheet is the percent. Size months from your loan.',
     },
     sources: [
       {
         label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
         url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
-        note: 'Presale and unit-release requirements, bona fide commitments with meaningful deposits, and limits on unsold speculative units. Construction lenders underwrite how fast that project will sell. They do not take a generic monthly sticker as the plan. Opened 2026-12-06.',
+        note: 'Presale requirements, bona fide deposits, limits on unsold speculative units. Pace is project-specific. Opened 2026-12-07.',
       },
       {
-        label:
-          'Fannie Mae Selling Guide, Full Review: Additional Eligibility Requirements for Units in New and Newly Converted Condo Projects',
+        label: 'Fannie Mae Selling Guide B4-2.2-03, Full Review for new condo projects',
         url: 'https://selling-guide.fanniemae.com/sel/b4-2.2-03/full-review-additional-eligibility-requirements-units-new-and-newly-converted-condo-projects',
-        note: 'At least 50% of units conveyed or under contract to principal-residence or second-home purchasers. That test is for unit-buyer mortgages, not the construction draw and not sell-out. Opened 2026-12-06.',
+        note: '50% conveyed or under contract to principal-residence or second-home purchasers. Unit-buyer mortgages, not the construction draw. Opened 2026-12-07.',
       },
     ],
     faqs: [
@@ -449,7 +448,32 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'Before they pick up, the sales team should already know which unit the buyer looked at, whether it is still open and at what price, how far they went, and whether they came back. A name and a phone number is not that picture. Calling without it is a cold call.',
     datePublished: '2026-10-04',
-    dateModified: '2026-11-12',
+    dateModified: '2026-12-07',
+    ctaLead: 'Cold calls stretch sell-out. Extra months are already on the loan.',
+    ctaTitle: 'What does a month of cold calls cost you?',
+    takeaways: [
+      'A CRM name and phone is a contact. The briefing is unit, live status, depth, and return.',
+      'The unit trail starts on an interactive floor plan, not a PDF package.',
+      'Rank who to call by return visits and unit-level depth, not who filled the form last.',
+    ],
+    pullQuote: 'A name and a phone number is not the briefing.',
+    workedExample: {
+      title: 'Illustrative: ranked list vs contact list',
+      rows: [
+        'Forty form fills this week. Twelve opened a specific unit and saw a live price.',
+        'Of those twelve, four came back a second time. Those four are the first dials.',
+        'The other twenty-eight are a contact list. Call them after the ranked four, not instead of them.',
+        'Method: filter by unit opened + live price seen + return visit. Then dial in that order.',
+      ],
+      note: 'Illustrative ranking. Your CRM fields are the ones that matter. Put the unit in the tools the sales team already opens.',
+    },
+    sources: [
+      {
+        label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
+        url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
+        note: 'Presale and unit-release requirements, bona fide commitments with meaningful deposits, and limits on unsold speculative units. Cold calls that never become qualifying contracts do not move that line. Opened 2026-12-07.',
+      },
+    ],
     faqs: [
       {
         q: 'What should a sales team know before they call a condo buyer?',
@@ -460,8 +484,12 @@ export const INSIGHTS: InsightArticle[] = [
         a: 'No. A CRM row with a name and “interested” is a contact. The sales team still needs the unit in the tools they already use. Otherwise the first minute is “so what were you looking at?”',
       },
       {
+        q: 'Where does the unit trail come from?',
+        a: 'From the project website. An interactive floor plan lets the buyer click a unit and leave a path. A PDF cannot. Same-night follow-up locks that picture before they go cold.',
+      },
+      {
         q: 'Why does this matter on a boutique residential project?',
-        a: 'Cold calls stretch sell-out. Extra months on a typical boutique $10M–$15M loan at about 8% are about $67k–$100k of interest. Method: loan × rate ÷ 12.',
+        a: 'Cold calls stretch sell-out. Extra months are interest plus ads and ops. Size the month from your loan. See how much an extra month costs for the interest method.',
       },
     ],
   },
@@ -474,7 +502,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'A reserved buyer still has to live through the build. They stay if they can reopen their unit at live price, follow-up did not die after night one, and the sales team already knows which one. A PDF from week one will not hold them. A walk-away in the qualifying count is a hole in the draw.',
     datePublished: '2026-10-11',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-07',
     ctaLead: 'If a cancellation slips the draw, those months are already on the loan.',
     ctaTitle: 'What does a hole in the presale line cost you?',
     takeaways: [
@@ -486,12 +514,12 @@ export const INSIGHTS: InsightArticle[] = [
       {
         label: 'Florida Statutes § 718.503 (2025), Developer disclosure prior to sale; voidability',
         url: 'https://www.flsenate.gov/Laws/Statutes/2025/718.503',
-        note: 'A Florida residential condo purchase contract is voidable for 15 days after the buyer executes it and receives the required documents. Waiver has no effect. That is the first window, not the whole build. Opened 2026-11-29.',
+        note: 'A Florida residential condo purchase contract is voidable for 15 days after the buyer executes it and receives the required documents. Waiver has no effect. That is the first window, not the whole build. Opened 2026-12-07.',
       },
       {
         label: 'Florida Statutes § 718.202 (2025), Sales or reservation deposits prior to closing',
         url: 'https://www.flsenate.gov/Laws/Statutes/2025/718.202',
-        note: 'Reservation deposits sit in escrow and refund in full on written request. A reservation is not a qualifying presale. Opened 2026-11-29.',
+        note: 'Reservation deposits sit in escrow and refund in full on written request. A reservation is not a qualifying presale. Opened 2026-12-07.',
       },
     ],
     faqs: [
