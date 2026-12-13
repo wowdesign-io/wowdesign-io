@@ -107,7 +107,7 @@ const INSIGHT_BODY_WORDS: Record<string, number> = {
   'digital-twin-pre-construction': 492,
   'follow-up-pre-construction-buyers': 482,
   'interactive-floor-plan-vs-pdf': 454,
-  'sell-pre-construction-condos-faster': 453,
+  'sell-pre-construction-condos-faster': 1002,
   'virtual-showroom-pre-construction': 465,
   'boutique-website-besides-renderings': 510,
   'how-long-sell-out-20-40-unit-condo': 790,
@@ -335,23 +335,57 @@ export const INSIGHTS: InsightArticle[] = [
     tag: 'Sell-out',
     h1: 'How to sell pre-construction condos faster',
     description:
-      'Sell pre-construction faster by letting buyers pick a unit tonight, sending follow-up automatically, and giving the sales team the picture before they call. Extra months of loan interest plus marketing burn are the cost of delay.',
+      'Sell pre-construction condos faster when a buyer can pick a unit tonight from their phone, follow-up goes out the same night, and the sales team already knows which one. Missing any of those three is extra months, not a rendering problem.',
     answer:
-      'Sell pre-construction condos faster by letting buyers pick a unit from their phone, running follow-up the same night, and giving your sales team the picture before they call. Extra months cost loan interest plus marketing burn. About $67k–$100k a month to the bank on a typical boutique loan.',
+      'Sell pre-construction condos faster when a buyer can pick a unit tonight from their phone, follow-up goes out the same night with that unit, and the sales team already knows which one before they call. Missing any of those three is extra months. The scoreboard is months you still pay, not more renderings.',
     datePublished: '2026-09-08',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-13',
+    ctaLead: 'The three-part sequence is how months come off. The calculator sizes the ones you still pay.',
+    ctaTitle: 'See what a slipped sell-out month costs you.',
+    related: [
+      'how-long-sell-out-20-40-unit-condo',
+      'follow-up-pre-construction-buyers',
+      'interactive-floor-plan-vs-pdf',
+    ],
+    takeaways: [
+      'Three pieces: pick a unit tonight, same-night follow-up, sales team already knows which one.',
+      'More renderings do not shorten sell-out. They sell the look.',
+      'Extra months are the scoreboard. Size them from your loan.',
+    ],
+    pullQuote: 'Missing any of those three is extra months.',
+    workedExample: {
+      title: 'Illustrative: four months until a buyer can commit',
+      rows: [
+        'Sales office opens in month 4. Until then buyers only get a PDF.',
+        'Qualifying contracts cannot land until someone can pick a unit and sign.',
+        'Those four months sit on the loan before the first clock starts.',
+        'Method: months until a buyer can pick a live unit = months you pay before the draw can move.',
+      ],
+      note: 'Illustrative. Your term sheet is the percent. Size the months from your loan.',
+    },
+    sources: [
+      {
+        label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
+        url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
+        note: 'Presale requirements, bona fide deposits, limits on unsold speculative units. Pace is project-specific. Opened 2026-12-13.',
+      },
+    ],
     faqs: [
       {
+        q: 'How to sell pre-construction condos faster?',
+        a: 'A buyer picks a unit tonight from their phone, follow-up goes out the same night with that unit, and the sales team already knows which one before they call. Missing any of those three is extra months. More renderings do not close that gap.',
+      },
+      {
+        q: 'Do more renderings shorten sell-out?',
+        a: 'No. Renderings sell the look of a building that does not exist yet. Sell-out shortens when a buyer can pick a live unit, get it back the same night, and take a call from a sales team that already knows which one.',
+      },
+      {
         q: 'How long does it take to sell out a 20–40 unit condo building?',
-        a: 'It depends on price, location, and whether buyers can commit before the sales office is open. The number that matters is extra months of interest and marketing. Run the calculator for your loan.',
+        a: 'There is no honest single month-count. Time two clocks: qualifying revenue so the lender funds, then the last unit. This page is whether those clocks can start. Extra months are the scoreboard. Size them from your loan.',
       },
       {
-        q: 'How do you keep pre-construction buyers from backing out during the build?',
-        a: 'They need something to come back to: their unit, live availability, and a sales team that already knows what they picked. A PDF they got in month one will not hold them.',
-      },
-      {
-        q: 'What does a boutique developer website need besides renderings?',
-        a: 'Live units, live price, a way to pick one tonight, and a path into the tools the sales team already uses. Renderings without that do not tell your sales team who is ready.',
+        q: 'What happens if follow-up waits until Monday?',
+        a: 'A buyer who picked a unit on Saturday is cold by Monday if nothing came back. Same-night follow-up is that unit, live availability, and a way back into it. A generic pack on Monday is not that.',
       },
     ],
   },

@@ -55,7 +55,7 @@ const RELATED_DEFAULTS: Record<string, string[]> = {
   'sell-pre-construction-condos-faster': [
     'how-long-sell-out-20-40-unit-condo',
     'follow-up-pre-construction-buyers',
-    'boutique-website-besides-renderings',
+    'interactive-floor-plan-vs-pdf',
   ],
   'boutique-website-besides-renderings': [
     'digital-twin-pre-construction',
