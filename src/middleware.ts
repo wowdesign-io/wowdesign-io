@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
-import { injectWowTwinBar } from '@/lib/twinBarHtml'
+import { buildImmersiveTwinShellHtml, injectWowTwinBar } from '@/lib/twinBarHtml'
 
 /** Production custom domains — /hero-lab stays WIP on *.vercel.app only. */
 const PROD_HOSTS = new Set(['wowdesign.io', 'www.wowdesign.io'])
@@ -19,6 +19,8 @@ const TWIN_HOSTS: Record<string, TwinHost> = {
     title: '3D Lite demo',
     planpointHostName: 'planpoint360',
   },
+  // Immersive: kept in TWIN_HOSTS for favicon / legacy path redirects only.
+  // Document hits serve a wowdesign shell + direct Planpoint iframe (not reverse-proxy).
   '3dimmersive.wowdesign.io': {
     demoPath: '/demo/planpoint3d',
     title: 'Immersive 3D demo',
@@ -232,6 +234,35 @@ export async function middleware(req: NextRequest) {
 
     if (isTwinFavicon(pathname)) {
       return NextResponse.redirect('https://www.wowdesign.io/favicon.png', 302)
+    }
+
+    /*
+     * Immersive: stay on 3dimmersive.wowdesign.io (call + /proposal assign), but do
+     * not reverse-proxy WebGPU through Vercel — that stayed black too long. Serve a
+     * thin wowdesign shell that iframes app.planpoint.io directly (Planpoint marketing path).
+     */
+    if (host === '3dimmersive.wowdesign.io') {
+      const accept = req.headers.get('accept') ?? ''
+      const isAsset = pathname.startsWith('/_next') || /\.[a-zA-Z0-9]+$/.test(pathname)
+      if (pathname !== '/' && pathname !== '' && !isAsset && !pathname.startsWith('/api')) {
+        const url = new URL(req.url)
+        url.pathname = '/'
+        return NextResponse.redirect(url, 308)
+      }
+      if (isAsset || pathname.startsWith('/api')) {
+        return new NextResponse(null, { status: 404 })
+      }
+      if (accept.includes('text/html') || pathname === '/' || pathname === '') {
+        return new NextResponse(buildImmersiveTwinShellHtml(req.nextUrl.search), {
+          status: 200,
+          headers: {
+            'content-type': 'text/html; charset=utf-8',
+            'cache-control': 'private, no-store',
+            'x-robots-tag': 'noindex, nofollow',
+          },
+        })
+      }
+      return new NextResponse(null, { status: 404 })
     }
 
     const dest = twinDest(req, twin)
