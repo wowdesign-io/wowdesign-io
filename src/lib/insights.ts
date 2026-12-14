@@ -102,7 +102,7 @@ export function insightsForHub(): InsightArticle[] {
 
 /** Body word counts from page.tsx (JSX stripped). Hub read time = body + answer + FAQs ÷ 200. */
 const INSIGHT_BODY_WORDS: Record<string, number> = {
-  'construction-loan-extra-month': 983,
+  'construction-loan-extra-month': 671,
   'construction-loan-presale-requirement': 747,
   'digital-twin-pre-construction': 492,
   'follow-up-pre-construction-buyers': 482,
@@ -114,7 +114,7 @@ const INSIGHT_BODY_WORDS: Record<string, number> = {
   'what-sales-team-should-know-before-calling': 749,
   'keep-pre-construction-buyers-from-backing-out': 856,
   'why-construction-lenders-care-about-presales': 1073,
-  'how-fast-pre-sell-construction-loan-draw': 803,
+  'how-fast-pre-sell-construction-loan-draw': 796,
   'sell-last-units-pre-construction-condo': 568,
   'what-counts-qualifying-presale-construction-loan': 530,
 }
@@ -133,11 +133,11 @@ export const INSIGHTS: InsightArticle[] = [
     tag: 'Construction loan',
     h1: 'How much does an extra month of a construction loan cost?',
     description:
-      'On a typical boutique $10M–$15M construction loan at about 8%, monthly interest is about $67k–$100k. That is loan × rate ÷ 12. Extra months also burn marketing and ops. Size it from your loan.',
+      'Monthly construction-loan interest is loan × rate ÷ 12. On a typical boutique $10M–$15M loan at about 8%, that is about $67k–$100k a month to the bank. Add marketing and ops. Size the month from your loan.',
     answer:
-      'On a typical boutique $10M–$15M construction loan at about 8%, monthly interest is about $67k–$100k. That is loan × rate ÷ 12. Extra months also burn marketing and ops. Three extra months on a $12M loan at 8% is $240k in interest before you add burn. Size it from your loan.',
+      'Monthly construction-loan interest is loan × rate ÷ 12. On a typical boutique $10M–$15M loan at about 8%, that is about $67k–$100k a month to the bank. A $12M loan at 8% is $80,000. Add marketing and ops on top. Three extra months at that size is $240k of interest before burn. Size it from your loan.',
     datePublished: '2026-09-08',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-20',
     ctaLead: 'Put your loan, rate, and monthly burn on the calculator.',
     ctaTitle: 'What does an extra month cost on your numbers?',
     takeaways: [
@@ -145,16 +145,27 @@ export const INSIGHTS: InsightArticle[] = [
       'Ads and ops keep running. Leave burn at 0 only if you want the bank line.',
       'Extra months can deplete the interest reserve before sell-out. That is still your month.',
     ],
+    pullQuote: 'The extra month is loan × rate ÷ 12, plus whatever you still spend until the last unit is gone.',
+    workedExample: {
+      title: 'Illustrative: interest plus burn',
+      rows: [
+        '$12M loan × 8% ÷ 12 = $80,000 interest per month.',
+        'Three extra months of interest = $240,000.',
+        'Add $15k/mo burn × 3 = $45,000. Extra three months = $285,000.',
+        'Method: (loan × rate ÷ 12 × months) + (monthly burn × months).',
+      ],
+      note: 'Illustrative. Your term sheet is the rate. Leave burn at 0 for the bank line only.',
+    },
     sources: [
       {
         label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
         url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
-        note: 'An appropriate interest reserve should cover interest through anticipated completion and sale. Delays and market changes are how that reserve is depleted before the project is done. Opened 2026-11-22.',
+        note: 'Interest reserve should cover interest through anticipated completion and sale. Opened 2026-12-20.',
       },
       {
-        label: 'FDIC RMS Manual, Construction and Land Development Lending (Core Analysis)',
+        label: 'FDIC RMS Manual, Construction and Land Development Lending',
         url: 'https://www.fdic.gov/risk-management-manual-examination-policies/construction-and-land-development-lending.pdf',
-        note: 'Examiners ask whether the bank uses interest reserves, and whether any extension of those reserves is backed by a realistic completion date and continued feasibility. Opened 2026-11-22.',
+        note: 'Examiners ask whether reserve extensions have a realistic completion date. Opened 2026-12-20.',
       },
     ],
     faqs: [
@@ -629,11 +640,11 @@ export const INSIGHTS: InsightArticle[] = [
     tag: 'Presale pace',
     h1: 'How fast do you need to pre-sell to hit a construction loan draw?',
     description:
-      'Pace to the draw is remaining qualifying revenue divided by months left on the term sheet. Not a units-per-month sticker from another building. Convert the lender percent to dollars, then to contracts they will count.',
+      'How fast you need to pre-sell to hit a construction loan draw is remaining qualifying revenue ÷ months left on the term sheet. Convert the lender percent to dollars. Soft holds do not count.',
     answer:
-      'Pace to the draw is remaining qualifying revenue divided by months left on the term sheet. Convert the lender percent to dollars, keep only contracts they will count, then divide by months left. Soft holds do not count. A units-per-month sticker from another building is a guess.',
+      'How fast you need to pre-sell to hit a construction loan draw is remaining qualifying revenue divided by months left on the term sheet. Convert the lender percent to dollars, keep only contracts they will count, then divide by months left. Soft holds do not count. A units-per-month sticker from another building is a guess.',
     datePublished: '2026-10-20',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-20',
     ctaLead: 'If the monthly pace is slipping, those months are already on the loan.',
     ctaTitle: 'What does a slipped draw month cost you?',
     takeaways: [
@@ -650,13 +661,13 @@ export const INSIGHTS: InsightArticle[] = [
         'If $2.4M is already in, remaining = $3.6M. Pace = $600k a month.',
         'At $520k mid-floor prices, $1M a month is about two qualifying contracts.',
       ],
-      note: 'Illustrative arithmetic. Method: (presale percent × project revenue − qualifying revenue already in) ÷ months left.',
+      note: 'Illustrative. Method: (presale percent × project revenue − qualifying revenue already in) ÷ months left.',
     },
     sources: [
       {
         label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
         url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
-        note: 'Presale and unit-release requirements, and bona fide commitments with meaningful deposits. Soft holds are not that. Opened 2026-11-30.',
+        note: 'Presale and unit-release requirements, and bona fide commitments with meaningful deposits. Soft holds are not that. Opened 2026-12-20.',
       },
     ],
     faqs: [
