@@ -26,11 +26,10 @@ export default function Page() {
   return (
     <InsightsArticle article={article}>
       <p>
-        The speed that matters is not a units-per-month sticker copied from another building. It is
-        how fast qualifying contracts, at the prices in your stack, reach the share of project
-        revenue your construction lender wrote on the term sheet. US lenders commonly want 50–70% of
-        revenue under those contracts before they fund. That range is a market pattern, not a
-        statute. Your sheet is the number that counts. See{' '}
+        How fast you need to pre-sell to hit a construction loan draw is a dollar pace, not a
+        units-per-month sticker. Take the lender percent on the term sheet, convert it to qualifying
+        revenue, subtract contracts they already count, then divide by months left. Soft holds do
+        not count. See{' '}
         <a href="/insights/construction-loan-presale-requirement">
           how many units you need to pre-sell
         </a>{' '}
@@ -42,20 +41,20 @@ export default function Page() {
       </p>
       <h2>What pace does the construction lender actually watch?</h2>
       <p>
-        The lender is watching dollars from contracts they will take, not a round unit count. Soft
-        holds, letters of intent, and related-party deals usually drop out of that math. Ten names
-        on a list can be six after the filter. Ask the lender in writing what they will take before
-        you brief the sales team that you are on pace. For why they wait on that line, see{' '}
+        The construction lender funds when enough project revenue is under contracts they will
+        take. US lenders commonly want 50–70% of revenue under those contracts. That range is a
+        market pattern, not a statute. Your sheet is the number that counts. They watch dollars from
+        qualifying contracts, not a round unit count. Soft holds, letters of intent, and
+        related-party deals usually drop out. Ten names on a list can be six after the filter.
+      </p>
+      <p>
+        Ask the lender in writing what they will take before you brief the sales team that you are
+        on pace. For why they wait on that line, see{' '}
         <a href="/insights/why-construction-lenders-care-about-presales">
           why construction lenders care about presales
         </a>
-        .
-      </p>
-      <p>
-        A published absorption rate from a different city is a guess. Comps in your submarket are
-        evidence for the lender. A number copied from a different project is not your pace. Pace is
-        remaining qualifying dollars divided by the months you still have before you miss the
-        window on the sheet.
+        . A published absorption rate from a different city is a guess. Pace is remaining qualifying
+        dollars divided by the months you still have before you miss the window on the sheet.
       </p>
       <h2>How do you convert the presale percent into a monthly pace?</h2>
       <p>
@@ -108,9 +107,9 @@ export default function Page() {
       <p>
         That $1M (or $600k) is not a unit count. At $520k mid-floor prices, $1M a month is about two
         qualifying contracts. At $400k studios, it is closer to three. Brief the sales team from
-        the dollar pace, not from “we need half the stack.” If cheaper units move first, unit count
-        can look fine while the revenue pace is still short. Recheck the filter every week so soft
-        holds do not pad the brief.
+        the dollar pace, not from &ldquo;we need half the stack.&rdquo; If cheaper units move first,
+        unit count can look fine while the revenue pace is still short. Recheck the filter every
+        week so soft holds do not pad the brief.
       </p>
       <h2>What happens when the monthly pace slips?</h2>
       <p>
