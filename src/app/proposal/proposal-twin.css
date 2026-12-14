@@ -1,4 +1,4 @@
-/* Proposal twin launch chrome — brief page before assign to 3dlite / 3dimmersive */
+/* Proposal twin chrome — Lite still assigns to 3dlite; Immersive embeds Planpoint iframe */
 
 html:has([data-proposal-twin]),
 body:has([data-proposal-twin]) {
@@ -135,6 +135,23 @@ body:has([data-proposal-twin]) {
   letter-spacing: 0.04em;
   text-decoration: underline;
   text-underline-offset: 0.2em;
+}
+
+.proposal-twin--embed .proposal-twin__frameWrap {
+  flex: 1 1 auto;
+  min-height: 0;
+  position: relative;
+  background: #0b0b0b;
+}
+
+.proposal-twin--embed .proposal-twin__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  background: #0b0b0b;
 }
 
 @media screen and (max-width: 767px) {

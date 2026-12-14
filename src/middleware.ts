@@ -223,6 +223,30 @@ export async function middleware(req: NextRequest) {
 
   const twin = TWIN_HOSTS[host]
   if (twin) {
+    /*
+     * Immersive no longer reverse-proxies WebGPU through Vercel — that stayed
+     * black for a long time vs Planpoint's own iframe. Document hits on
+     * 3dimmersive go to the wowdesign shell (iframe → app.planpoint.io).
+     * Lite keeps the proxy below.
+     */
+    if (host === '3dimmersive.wowdesign.io') {
+      const accept = req.headers.get('accept') ?? ''
+      const isAsset = pathname.startsWith('/_next') || /\.[a-zA-Z0-9]+$/.test(pathname)
+      const wantsHtml = accept.includes('text/html') && !isAsset && !pathname.startsWith('/api')
+      if (wantsHtml || pathname === '/' || pathname === '' || /^\/demo\/planpoint/i.test(pathname)) {
+        const url = new URL('https://www.wowdesign.io/proposal/immersive')
+        const incoming = new URL(req.url)
+        incoming.searchParams.forEach((value, key) => {
+          url.searchParams.set(key, value)
+        })
+        return NextResponse.redirect(url, 302)
+      }
+      if (isTwinFavicon(pathname)) {
+        return NextResponse.redirect('https://www.wowdesign.io/favicon.png', 302)
+      }
+      // Stale asset/API hits from old proxied sessions — still rewrite upstream.
+    }
+
     // Old / bookmarked Planpoint paths → clean twin root (keeps query: lang, f, u, …).
     if (/^\/demo\/planpoint/i.test(pathname)) {
       const url = new URL(req.url)
