@@ -137,7 +137,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'Monthly construction-loan interest is loan × rate ÷ 12. On a typical boutique $10M–$15M loan at about 8%, that is about $67k–$100k a month to the bank. A $12M loan at 8% is $80,000. Add marketing and ops on top. Three extra months at that size is $240k of interest before burn. Size it from your loan.',
     datePublished: '2026-09-08',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-14',
     ctaLead: 'Put your loan, rate, and monthly burn on the calculator.',
     ctaTitle: 'What does an extra month cost on your numbers?',
     takeaways: [
@@ -160,12 +160,12 @@ export const INSIGHTS: InsightArticle[] = [
       {
         label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
         url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
-        note: 'Interest reserve should cover interest through anticipated completion and sale. Opened 2026-12-20.',
+        note: 'Interest reserve should cover interest through anticipated completion and sale. Opened 2026-12-14.',
       },
       {
         label: 'FDIC RMS Manual, Construction and Land Development Lending',
         url: 'https://www.fdic.gov/risk-management-manual-examination-policies/construction-and-land-development-lending.pdf',
-        note: 'Examiners ask whether reserve extensions have a realistic completion date. Opened 2026-12-20.',
+        note: 'Examiners ask whether reserve extensions have a realistic completion date. Opened 2026-12-14.',
       },
     ],
     faqs: [
@@ -644,7 +644,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'How fast you need to pre-sell to hit a construction loan draw is remaining qualifying revenue divided by months left on the term sheet. Convert the lender percent to dollars, keep only contracts they will count, then divide by months left. Soft holds do not count. A units-per-month sticker from another building is a guess.',
     datePublished: '2026-10-20',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-14',
     ctaLead: 'If the monthly pace is slipping, those months are already on the loan.',
     ctaTitle: 'What does a slipped draw month cost you?',
     takeaways: [
@@ -667,7 +667,7 @@ export const INSIGHTS: InsightArticle[] = [
       {
         label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
         url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
-        note: 'Presale and unit-release requirements, and bona fide commitments with meaningful deposits. Soft holds are not that. Opened 2026-12-20.',
+        note: 'Presale and unit-release requirements, and bona fide commitments with meaningful deposits. Soft holds are not that. Opened 2026-12-14.',
       },
     ],
     faqs: [
