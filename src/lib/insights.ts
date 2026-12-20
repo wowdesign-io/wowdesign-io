@@ -109,7 +109,7 @@ const INSIGHT_BODY_WORDS: Record<string, number> = {
   'interactive-floor-plan-vs-pdf': 454,
   'sell-pre-construction-condos-faster': 1002,
   'virtual-showroom-pre-construction': 465,
-  'boutique-website-besides-renderings': 510,
+  'boutique-website-besides-renderings': 1017,
   'how-long-sell-out-20-40-unit-condo': 790,
   'what-sales-team-should-know-before-calling': 749,
   'keep-pre-construction-buyers-from-backing-out': 856,
@@ -407,21 +407,50 @@ export const INSIGHTS: InsightArticle[] = [
     description:
       'A boutique developer website still needs renderings for the look. It also needs live units, live price, a way to pick one tonight, and a path into the tools the sales team already uses.',
     answer:
-      'Renderings sell the look. A boutique residential project website also needs live units, live price, a way to pick one tonight, and a path into the tools the sales team already uses. Pictures without that do not tell anyone who is ready, and extra months of the loan keep running.',
+      'Renderings sell the look. A boutique residential project website also needs live units, live price, a way to pick one tonight, and a path into the tools the sales team already uses. Pictures without that do not tell anyone who is ready. Extra months of the loan keep running until someone can actually commit.',
     datePublished: '2026-09-13',
-    dateModified: '2026-11-12',
+    dateModified: '2026-12-20',
+    ctaLead: 'If the site is only pictures, those months are already on the loan.',
+    ctaTitle: 'See what a slipped month costs you.',
+    takeaways: [
+      'Renderings sell the look. The site still has to let a buyer pick a live unit tonight.',
+      'Live price and availability sit next to the stills, not in a Monday email.',
+      'A form fill is a name. A unit click is the briefing the sales team needs.',
+    ],
+    pullQuote: 'Pictures without a live unit leave the sales team guessing.',
+    workedExample: {
+      title: 'Illustrative: pictures-only weekend vs live units',
+      rows: [
+        'Forty visitors. Site is renderings plus a request button. Forty form fills, zero units picked.',
+        'Sales team calls the forty. Every call starts with which unit they wanted. Most do not remember a number.',
+        'Same forty with live units: twelve click 4B or 7A at today’s price. Follow-up goes out that night with that unit.',
+        'Method: count unit-level opens with live price seen, not form fills.',
+      ],
+      note: 'Illustrative. Your CRM fields are the ones that matter. Put the unit in the tools the sales team already opens.',
+    },
+    sources: [
+      {
+        label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
+        url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
+        note: 'Presale requirements, bona fide deposits, limits on unsold speculative units. A rendering gallery does not produce a qualifying contract. Opened 2026-12-20.',
+      },
+    ],
     faqs: [
       {
         q: 'What does a boutique developer website need besides renderings?',
         a: 'Live units, live price, a way to pick one tonight, and a path into the tools the sales team already uses. Renderings still sell the look. They do not tell anyone who is ready.',
       },
       {
-        q: 'Do renderings still matter on a boutique residential project site?',
-        a: 'Yes. They sell the look of a building that does not exist yet. The site still has to answer which unit, at what price, and whether it is still open.',
+        q: 'Why are renderings not enough on a boutique pre-construction website?',
+        a: 'A still cannot tell anyone which unit is open, what it costs today, or whether the person who stared at 4B is ready for a call. A rendering pack plus a request button is still pictures. The sales team gets a name, not a briefing.',
       },
       {
-        q: 'Is this the same as a digital twin or a virtual showroom?',
-        a: 'Close, but not the same phrase. The showroom is the gallery they land on. The twin is the live building inside it. The site still needs the checklist around both, not only the pictures.',
+        q: 'Can a buyer pick a specific unit tonight if the site is only pictures?',
+        a: 'No. If they have to wait for a PDF, or for someone to email a packet on Monday, they wait. Some of them do not come back. A request button under a pretty image is not a unit pick.',
+      },
+      {
+        q: 'What should the sales team see besides a name and a phone number?',
+        a: 'Which unit they looked at, whether it is still open and at what price, how far they went, and whether they came back. A form fill is a contact. A unit click is the briefing.',
       },
     ],
   },
