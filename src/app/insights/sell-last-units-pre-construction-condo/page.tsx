@@ -4,18 +4,30 @@ import { getInsight } from '@/lib/insights'
 import { SITE } from '@/lib/site'
 
 const article = getInsight('sell-last-units-pre-construction-condo')
+const url = `${SITE}/insights/${article.slug}`
 
 export const metadata: Metadata = {
   title: article.h1,
   description: article.description,
-  alternates: { canonical: `${SITE}/insights/${article.slug}` },
+  alternates: { canonical: url },
+  openGraph: {
+    title: article.h1,
+    description: article.description,
+    url,
+    type: 'article',
+  },
+  twitter: {
+    title: article.h1,
+    description: article.description,
+  },
 }
 
 export default function Page() {
   return (
     <InsightsArticle article={article}>
       <p>
-        The first wave is the easy stack. Best views, friends and family, early prices. Those units leave. What is left is the leftover view, the leftover floor, the leftover price. A PDF from month one still shows the penthouse that already closed. A buyer in month seven cannot tell what is actually open.
+        The first wave is the easy stack. Best views, friends and family, early prices. Those units leave. What is left is the leftover view, the leftover floor, the leftover price. A PDF from month one still shows the penthouse that already closed. A buyer in month seven cannot tell what is actually open. See{' '}
+        <a href="/insights/interactive-floor-plan-vs-pdf">interactive floor plan versus a PDF</a> for the live floor leftovers still need.
       </p>
       <p>
         You sell leftovers the same way you should have sold the first wave, except the inventory has to be true today. Live units. Live price. The ones that are gone stay gone on the site. The sales team calls people who already looked at a leftover unit, not a list from the launch party.

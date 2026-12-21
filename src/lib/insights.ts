@@ -102,20 +102,20 @@ export function insightsForHub(): InsightArticle[] {
 
 /** Body word counts from page.tsx (JSX stripped). Hub read time = body + answer + FAQs ÷ 200. */
 const INSIGHT_BODY_WORDS: Record<string, number> = {
-  'construction-loan-extra-month': 671,
+  'construction-loan-extra-month': 692,
   'construction-loan-presale-requirement': 747,
   'digital-twin-pre-construction': 492,
-  'follow-up-pre-construction-buyers': 482,
+  'follow-up-pre-construction-buyers': 515,
   'interactive-floor-plan-vs-pdf': 454,
   'sell-pre-construction-condos-faster': 1002,
   'virtual-showroom-pre-construction': 465,
-  'boutique-website-besides-renderings': 1017,
+  'boutique-website-besides-renderings': 1040,
   'how-long-sell-out-20-40-unit-condo': 790,
   'what-sales-team-should-know-before-calling': 749,
   'keep-pre-construction-buyers-from-backing-out': 856,
   'why-construction-lenders-care-about-presales': 1073,
   'how-fast-pre-sell-construction-loan-draw': 796,
-  'sell-last-units-pre-construction-condo': 568,
+  'sell-last-units-pre-construction-condo': 574,
   'what-counts-qualifying-presale-construction-loan': 530,
 }
 
@@ -137,7 +137,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'Monthly construction-loan interest is loan × rate ÷ 12. On a typical boutique $10M–$15M loan at about 8%, that is about $67k–$100k a month to the bank. A $12M loan at 8% is $80,000. Add marketing and ops on top. Three extra months at that size is $240k of interest before burn. Size it from your loan.',
     datePublished: '2026-09-08',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-21',
     ctaLead: 'Put your loan, rate, and monthly burn on the calculator.',
     ctaTitle: 'What does an extra month cost on your numbers?',
     takeaways: [
@@ -160,12 +160,12 @@ export const INSIGHTS: InsightArticle[] = [
       {
         label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
         url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
-        note: 'Interest reserve should cover interest through anticipated completion and sale. Opened 2026-12-14.',
+        note: 'Interest reserve should cover interest through anticipated completion and sale. Opened 2026-12-21.',
       },
       {
         label: 'FDIC RMS Manual, Construction and Land Development Lending',
         url: 'https://www.fdic.gov/risk-management-manual-examination-policies/construction-and-land-development-lending.pdf',
-        note: 'Examiners ask whether reserve extensions have a realistic completion date. Opened 2026-12-14.',
+        note: 'Examiners ask whether reserve extensions have a realistic completion date. Opened 2026-12-21.',
       },
     ],
     faqs: [
@@ -221,7 +221,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'Follow-up is what happens after a buyer shows interest. The same night, not Monday. They should get the unit they looked at, not a generic pack. During the build they need that unit to still be there. Your sales team should already know which one before they call.',
     datePublished: '2026-09-08',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-21',
     faqs: [
       {
         q: 'When should follow-up go out after a unit request?',
@@ -409,7 +409,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'Renderings sell the look. A boutique residential project website also needs live units, live price, a way to pick one tonight, and a path into the tools the sales team already uses. Pictures without that do not tell anyone who is ready. Extra months of the loan keep running until someone can actually commit.',
     datePublished: '2026-09-13',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-21',
     ctaLead: 'If the site is only pictures, those months are already on the loan.',
     ctaTitle: 'See what a slipped month costs you.',
     takeaways: [
@@ -432,7 +432,7 @@ export const INSIGHTS: InsightArticle[] = [
       {
         label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
         url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
-        note: 'Presale requirements, bona fide deposits, limits on unsold speculative units. A rendering gallery does not produce a qualifying contract. Opened 2026-12-20.',
+        note: 'Presale requirements, bona fide deposits, limits on unsold speculative units. A rendering gallery does not produce a qualifying contract. Opened 2026-12-21.',
       },
     ],
     faqs: [
@@ -727,7 +727,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'The last units are leftover views and leftover prices after the first wave is gone. They do not sell from a PDF of floors that already closed. Keep what is still open live on the site. The sales team should call people who already looked at those leftovers, not a month-one list.',
     datePublished: '2026-10-25',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-21',
     faqs: [
       {
         q: 'How do you sell the last units in a pre-construction condo?',

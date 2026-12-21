@@ -5,6 +5,7 @@ import PageHero from '@/components/PageHero'
 import PageCta from '@/components/PageCta'
 import FaqAccordion from '@/components/FaqAccordion'
 import SiteChrome from '@/components/SiteChrome'
+import InnerButton from '@/components/InnerButton'
 import InsightsTagIcon from '@/components/InsightsTagIcon'
 import { articleSchema, breadcrumbList, faqPage, personAndy } from '@/lib/schema'
 import type { InsightArticle } from '@/lib/insights'
@@ -149,6 +150,39 @@ export default function InsightsArticle({
                             </ul>
                           </div>
                         ) : null}
+                        <div className="features-typography-card insights-callout">
+                          <div className="features-typography-card-single">
+                            <div className="text-style-tagline">Carry cost calculator</div>
+                            <p>
+                              {article.ctaLead ??
+                                'Put your loan, rate, and monthly burn on the calculator.'}{' '}
+                              <a
+                                href="/carry-cost-calculator"
+                                data-cta={`Insights CTA - ${article.slug}`}
+                              >
+                                Run the carry cost calculator
+                              </a>
+                              .
+                            </p>
+                            <div className="features-button-wrapper">
+                              <div className="primary-button-wrapper">
+                                <InnerButton
+                                  href="/carry-cost-calculator"
+                                  label="Carry Cost Calc"
+                                  cta={`Insights CTA - ${article.slug}`}
+                                />
+                              </div>
+                            </div>
+                          </div>
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src="/images/Features-Card-Shape-Top-Left.svg" loading="lazy" alt="" className="features-typography-card-shape top-left" />
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src="/images/Features-Card-Shape-Top-Right.svg" loading="lazy" alt="" className="features-typography-card-shape top-right" />
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src="/images/Features-Card-Shape-Bottom-Left.svg" loading="lazy" alt="" className="features-typography-card-shape bottom-left" />
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src="/images/Features-Card-Shape-Bottom-Right.svg" loading="lazy" alt="" className="features-card-shape-bottom-right" />
+                        </div>
                       </div>
 
                       {/* End of body — before related / FAQ */}

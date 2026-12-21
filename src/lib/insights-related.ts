@@ -45,7 +45,7 @@ const RELATED_DEFAULTS: Record<string, string[]> = {
   'follow-up-pre-construction-buyers': [
     'what-sales-team-should-know-before-calling',
     'keep-pre-construction-buyers-from-backing-out',
-    'sell-pre-construction-condos-faster',
+    'interactive-floor-plan-vs-pdf',
   ],
   'virtual-showroom-pre-construction': [
     'digital-twin-pre-construction',
@@ -69,7 +69,7 @@ const RELATED_DEFAULTS: Record<string, string[]> = {
   ],
   'sell-last-units-pre-construction-condo': [
     'how-long-sell-out-20-40-unit-condo',
-    'sell-pre-construction-condos-faster',
+    'interactive-floor-plan-vs-pdf',
     'keep-pre-construction-buyers-from-backing-out',
   ],
   'what-counts-qualifying-presale-construction-loan': [
