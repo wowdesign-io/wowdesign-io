@@ -4,11 +4,22 @@ import { getInsight } from '@/lib/insights'
 import { SITE } from '@/lib/site'
 
 const article = getInsight('follow-up-pre-construction-buyers')
+const url = `${SITE}/insights/${article.slug}`
 
 export const metadata: Metadata = {
   title: article.h1,
   description: article.description,
-  alternates: { canonical: `${SITE}/insights/${article.slug}` },
+  alternates: { canonical: url },
+  openGraph: {
+    title: article.h1,
+    description: article.description,
+    url,
+    type: 'article',
+  },
+  twitter: {
+    title: article.h1,
+    description: article.description,
+  },
 }
 
 export default function Page() {
@@ -60,7 +71,8 @@ export default function Page() {
       </p>
       <p>
         The tools the sales team already uses should show the unit, not a blank contact. That is the difference between a call that closes and a call that asks “so what were you looking at?” See{' '}
-        <a href="/insights/sell-pre-construction-condos-faster">how to sell pre-construction condos faster</a> for the full sequence: pick a unit, follow-up the same night, then the call.
+        <a href="/insights/sell-pre-construction-condos-faster">how to sell pre-construction condos faster</a> for the full sequence: pick a unit, follow-up the same night, then the call. The unit they can come back to is an{' '}
+        <a href="/insights/interactive-floor-plan-vs-pdf">interactive floor plan versus a PDF</a>, not a Monday packet.
       </p>
       <h2>What delay costs</h2>
       <p>

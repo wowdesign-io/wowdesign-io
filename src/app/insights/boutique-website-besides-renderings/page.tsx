@@ -49,8 +49,7 @@ export default function Page() {
         unit at a live price, and leave a trail. Follow-up then goes out the same night with that
         unit. See{' '}
         <a href="/insights/follow-up-pre-construction-buyers">what follow-up should include</a>.
-        Your sales team only calls people who already picked something. If any of that is missing,
-        the renderings did their job and the site did not.
+        Your sales team only calls people who already picked something.
       </p>
       <h2>What does live inventory have to answer that a still cannot?</h2>
       <p>
@@ -70,9 +69,8 @@ export default function Page() {
       </p>
       <p>
         If the site is only pictures, the buyer waits until Monday. The sales team also waits. They
-        call a list of people who liked the project and guess which unit. That is not a briefing.
-        The table is the split. Pictures sell the look. The rest of the site has to do the job the
-        pictures cannot.
+        call a list of people who liked the project and guess which unit. The table is the split.
+        Pictures sell the look. The rest of the site has to do the job the pictures cannot.
       </p>
       <div className="table-scroll">
         <table>
@@ -168,10 +166,9 @@ export default function Page() {
         renderings are not.
       </p>
       <p>
-        Pictures without a live unit leave the sales team guessing. The closer is the checklist, not
-        another still. Live units, live price, a way to pick one tonight, and a path into the tools
-        the sales team already uses. That is what a boutique developer website needs besides
-        renderings.
+        Pictures without a live unit leave the sales team guessing. The checklist is live units,
+        live price, a way to pick one tonight, and a path into the tools the sales team already
+        uses. That is what a boutique developer website needs besides renderings.
       </p>
     </InsightsArticle>
   )
