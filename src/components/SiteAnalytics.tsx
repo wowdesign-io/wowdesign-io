@@ -12,6 +12,7 @@ const CLARITY_ID = 'xblutmy6s9'
  *
  * 2026-11-02: internal-link clicks delay navigation ~400ms so GA4 can flush.
  * 2026-11-12: production-host gate (no GA/Clarity on *.vercel.app).
+ * 2026-12-21: insights_cta_click also fires on any Insights article link to the calculator.
  */
 export default function SiteAnalytics() {
   return (
@@ -163,7 +164,10 @@ export default function SiteAnalytics() {
       tracked = true;
     }
 
-    if (/Insights CTA/i.test(cta) && href.indexOf('carry-cost-calculator') !== -1) {
+    if (
+      href.indexOf('carry-cost-calculator') !== -1 &&
+      (/Insights CTA/i.test(cta) || path().indexOf('/insights/') === 0)
+    ) {
       var slug = '';
       var m = cta.match(/Insights CTA\\s*-\\s*(.+)$/i);
       if (m) slug = m[1].trim();

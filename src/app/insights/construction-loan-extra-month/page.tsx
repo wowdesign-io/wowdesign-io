@@ -45,7 +45,9 @@ export default function Page() {
         The formula treats the full loan as outstanding so you can size delay. Construction loans
         usually accrue on what has been drawn. Early in the draw, the real bank line is smaller.
         Once most of the loan is out, or you are sitting after completion, this is the number. Use
-        it to size a slipped month, not to replace your lender&apos;s draw model.
+        it to size a slipped month, not to replace your lender&apos;s draw model. A month waiting
+        on the presale line with no draw still accrues on whatever is already outstanding, plus
+        the ads and ops that did not pause.
       </p>
       <div className="table-scroll">
         <table>
@@ -169,7 +171,9 @@ export default function Page() {
         <a href="/insights/keep-pre-construction-buyers-from-backing-out">
           how to keep buyers from backing out during the build
         </a>
-        . Size three to six extra months from your loan and run the calculator.
+        . If a buyer cannot click a live unit, the extra month starts before anyone signs. See{' '}
+        <a href="/insights/interactive-floor-plan-vs-pdf">interactive floor plan versus a PDF</a>.
+        Size three to six extra months from your loan and run the calculator.
       </p>
     </InsightsArticle>
   )

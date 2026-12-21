@@ -222,6 +222,27 @@ async function proxyTwinHtml(
 export async function middleware(req: NextRequest) {
   const host = (req.headers.get('host') ?? '').split(':')[0].toLowerCase()
   const { pathname } = req.nextUrl
+  const proto = (req.headers.get('x-forwarded-proto') ?? req.nextUrl.protocol.replace(':', ''))
+    .split(',')[0]
+    .trim()
+    .toLowerCase()
+
+  // Production: collapse HTTP + apex + trailing slash into one hop to https://www…/path
+  // so /insights/ is not a two-hop chain (Vercel HTTPS upgrade, then slash strip).
+  if (PROD_HOSTS.has(host)) {
+    const needsHttps = proto === 'http'
+    const needsWww = host === 'wowdesign.io'
+    const stripSlash = pathname.length > 1 && pathname.endsWith('/')
+    const collapseEn = pathname === '/en' || pathname === '/en/'
+    if (needsHttps || needsWww || stripSlash || collapseEn) {
+      const url = new URL(req.url)
+      url.protocol = 'https'
+      url.host = 'www.wowdesign.io'
+      if (collapseEn) url.pathname = '/'
+      else if (stripSlash) url.pathname = pathname.slice(0, -1)
+      return NextResponse.redirect(url, 308)
+    }
+  }
 
   const twin = TWIN_HOSTS[host]
   if (twin) {
