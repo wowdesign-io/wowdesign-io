@@ -104,7 +104,7 @@ export function insightsForHub(): InsightArticle[] {
 const INSIGHT_BODY_WORDS: Record<string, number> = {
   'construction-loan-extra-month': 692,
   'construction-loan-presale-requirement': 747,
-  'digital-twin-pre-construction': 492,
+  'digital-twin-pre-construction': 1082,
   'follow-up-pre-construction-buyers': 515,
   'interactive-floor-plan-vs-pdf': 454,
   'sell-pre-construction-condos-faster': 1002,
@@ -194,10 +194,44 @@ export const INSIGHTS: InsightArticle[] = [
     description:
       'In pre-construction sales, a digital twin is the live building on the project website: every unit, live price, live availability. Before anything is built. It is not a BIM model for the construction team, and it is not a scan of a finished space.',
     answer:
-      'In pre-construction sales, a digital twin is the live building a buyer can walk on their phone before a brick is laid. Every unit. Live price. Live availability. Architects often mean a BIM model for the build. That is a different job.',
+      'In pre-construction sales, a digital twin is the live building a buyer can walk on their phone before a brick is laid. Every unit. Live price. Live availability. Architects often mean a BIM model for the construction team. That is a different job, and mixing them leaves you with nothing a buyer can pick tonight.',
     datePublished: '2026-09-08',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-27',
+    ctaLead: 'If buyers cannot pick a live unit, those months are already on the loan.',
+    ctaTitle: 'What does waiting on a live unit cost you?',
+    takeaways: [
+      'A sales digital twin is the live building on the project website. It is not a BIM model for the construction team.',
+      'A rendering is a still of the look. A scan is of a space that already exists.',
+      'The test is whether a buyer can pick a specific unit at a live price tonight.',
+    ],
+    pullQuote: 'A construction model does not sell a unit.',
+    workedExample: {
+      title: 'Illustrative: BIM exists, buyers still cannot pick',
+      rows: [
+        'Construction team has a BIM model. Sales office is not open. Buyers get a rendering pack and a request button.',
+        'Forty weekend visitors. Zero can click 4B at today’s price. Forty names, zero units.',
+        'Same forty with a sales twin on the site: eleven open a specific unit at live price. Follow-up goes out that night with that unit.',
+        'Method: count unit-level opens with live price seen before a sales office exists, not whether a construction model is on disk.',
+      ],
+      note: 'Illustrative. A BIM file is not a qualifying contract. Size extra months from your loan.',
+    },
+    sources: [
+      {
+        label: 'NIST, Framework for a Digital Twin in Manufacturing',
+        url: 'https://www.nist.gov/publications/framework-digital-twin-manufacturing',
+        note: 'Engineering twin of a physical system. That is the construction and operations job, not a sales floor. Opened 2026-12-27.',
+      },
+      {
+        label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
+        url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
+        note: 'Presale requirements, bona fide deposits, limits on unsold speculative units. A construction model does not produce a qualifying contract. Opened 2026-12-27.',
+      },
+    ],
     faqs: [
+      {
+        q: 'What is a digital twin for pre-construction?',
+        a: 'In pre-construction sales, a digital twin is the live building a buyer can walk on their phone before a brick is laid. Every unit. Live price. Live availability. Architects often mean a BIM model for the construction team. That is a different job.',
+      },
       {
         q: 'Is a digital twin the same as a 3D rendering?',
         a: 'No. A rendering is a still of the look. A digital twin has to answer which unit, at what price, and whether it is still open.',
