@@ -5,20 +5,23 @@ import { SITE } from '@/lib/site'
 
 const article = getInsight('construction-loan-presale-requirement')
 const url = `${SITE}/insights/${article.slug}`
+const seoTitle = 'Construction lenders want 50–70% of project revenue'
+const seoDescription =
+  'US construction lenders commonly want 50–70% of project revenue under qualifying contracts before they fund. Count dollars, not a unit count. Your term sheet is the line.'
 
 export const metadata: Metadata = {
-  title: article.h1,
-  description: article.description,
+  title: seoTitle,
+  description: seoDescription,
   alternates: { canonical: url },
   openGraph: {
-    title: article.h1,
-    description: article.description,
+    title: seoTitle,
+    description: seoDescription,
     url,
     type: 'article',
   },
   twitter: {
-    title: article.h1,
-    description: article.description,
+    title: seoTitle,
+    description: seoDescription,
   },
 }
 

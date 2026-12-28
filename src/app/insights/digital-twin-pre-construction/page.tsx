@@ -26,11 +26,10 @@ export default function Page() {
   return (
     <InsightsArticle article={article}>
       <p>
-        On a boutique residential pre-construction project, people say digital twin for two jobs that
-        do not share a buyer. One is a model for the people building the thing. One is the live
-        building on the project website, on a phone, before a brick is laid. If you mix them, you
-        can spend on a construction model and still have nothing a buyer can pick tonight. This page
-        is the sales job.
+        On a boutique residential pre-construction project, people say digital twin for two jobs
+        that do not share a buyer. One is a model for the people building the thing. One is the
+        live building on the project website, on a phone, before a brick is laid. Mix them and you
+        can spend on a construction model and still have nothing a buyer can pick tonight.
       </p>
       <h2>Is a sales digital twin the same as a BIM model for the construction team?</h2>
       <p>
@@ -40,16 +39,11 @@ export default function Page() {
         in it. They cannot see if 4B is still open.
       </p>
       <p>
-        Engineering papers use the same two words for a virtual representation of a physical system,
-        synced to how that system behaves. That is the construction and operations job. It is not a
-        sales floor. In sales, those words mean the live building on the project website. Every
-        floor. Every unit. Live price. Live availability. On a phone. No app. That is the sales
-        digital twin.
-      </p>
-      <p>
-        If you buy the construction model and skip the sales job, you still have nothing a buyer can
-        commit to before the building exists. Construction tools stay on the job. Sales has to
-        answer which unit is open, at what price, tonight. The table is the split.
+        Engineering papers use the same two words for a virtual model of a physical system. That
+        is the construction job. In sales, those words mean the live building on the project
+        website. Every floor. Every unit. Live price. Live availability. On a phone. No app.
+        Construction tools stay on the job. Sales has to answer which unit is open, at what price,
+        tonight. The table is the split.
       </p>
       <div className="table-scroll">
         <table>
@@ -101,7 +95,7 @@ export default function Page() {
         <a href="/insights/boutique-website-besides-renderings">
           what a boutique developer website needs besides renderings
         </a>{' '}
-        for the rest of that checklist. Pictures without a live unit leave the sales team guessing.
+        for the rest of that checklist.
       </p>
       <h2>Is a digital twin the same as a 3D scan of a finished building?</h2>
       <p>
@@ -117,9 +111,7 @@ export default function Page() {
       <p>
         Pre-construction needs units that do not exist yet, wired to live price and live
         availability. A scan cannot do that. A sales twin can, because it is the live stack, not a
-        recording of a room. A finished-space scan also cannot take a reservation on a unit that is
-        not built yet. The sales team still has to explain which stack is yours. If they have to
-        wait until the building exists to walk a unit, the first clock has not started.
+        recording of a room.
       </p>
       <h2>Is a digital twin the same as a virtual showroom?</h2>
       <p>
@@ -150,12 +142,11 @@ export default function Page() {
       </p>
       <p>
         If they cannot do that, they wait. Waiting is extra months before qualifying contracts can
-        land. Those months sit on the loan before the first clock starts. See{' '}
+        land. See{' '}
         <a href="/insights/construction-loan-presale-requirement">
           how many units you need to pre-sell
         </a>{' '}
-        for the dollar line that clock is aiming at. Do not size the months from a sticker on this
-        page. Size them from your loan on{' '}
+        for the dollar line that clock is aiming at. Size the months from your loan on{' '}
         <a href="/insights/construction-loan-extra-month">
           how much an extra month of a construction loan costs
         </a>
@@ -163,31 +154,10 @@ export default function Page() {
       </p>
       <p>
         A live buyer-site glimpse of a twin in a real project:{' '}
-        <a href="https://demo.wowdesign.io">demo.wowdesign.io</a>. The scoreboard is still whether
-        someone can pick a unit tonight. A construction model on a laptop in the trailer does not
-        count.
-      </p>
-      <h2>What happens if the construction model exists and buyers still cannot pick a unit?</h2>
-      <p>
-        If the construction model exists and buyers still cannot pick a unit, the first sell-out
-        clock has not started. Qualifying contracts need a buyer who can commit to a unit. A BIM
-        file is not that. A form fill on a pretty picture is not that.
-      </p>
-      <p>
-        Selling out is two clocks: qualifying revenue so the lender funds, then the last unit. This
-        page is not those clocks. It is whether they can start. Extra months are the scoreboard. See{' '}
-        <a href="/insights/how-long-sell-out-20-40-unit-condo">
-          how long a 20–40 unit sell-out takes
-        </a>{' '}
-        for the clocks this twin is supposed to start, and{' '}
-        <a href="/insights/sell-pre-construction-condos-faster">
-          how to sell pre-construction condos faster
-        </a>{' '}
-        for the three-part sequence a live unit sits under.
-      </p>
-      <p>
-        A construction model does not sell a unit. A still does not sell a unit. A sales twin is
-        the live building a buyer can pick tonight.
+        <a href="https://demo.wowdesign.io">demo.wowdesign.io</a>. A construction model on a laptop
+        in the trailer does not count. If that model exists and buyers still cannot pick a unit, the
+        first sell-out clock has not started. A BIM file is not a qualifying contract. A form fill
+        on a pretty picture is not either.
       </p>
     </InsightsArticle>
   )

@@ -102,6 +102,12 @@ export default function Page() {
         burns marketing every month sell-out slips. The $400k+ figure on a typical boutique timeline
         is interest plus burn across three to six extra months, not interest alone.
       </p>
+      <p>
+        Burn is the part that stays off the bank statement. The marketing retainer, the broker
+        events, and the sales office still invoice every month the last units sit. Leave those
+        lines out and the extra month looks cheaper than it is. Put them on the calculator if you
+        want the real month, not only the interest line.
+      </p>
       <figure className="insights-figure">
         <svg
           viewBox="0 0 640 200"
@@ -160,6 +166,13 @@ export default function Page() {
         </a>
         .
       </p>
+      <p>
+        The reserve is a budget, not a pause button. If sell-out slips past the date on the sheet,
+        the bank still wants that interest covered. Cash from you or the guarantor fills the hole.
+        Ads and the people who answer the phone do not pause while that conversation happens.
+        Examiners ask whether a reserve extension has a realistic completion date. A hopeful extra
+        month on the calendar is not that date.
+      </p>
       <h2>What does faster sell-out keep on both clocks?</h2>
       <p>
         Hit the presale line faster and the build starts sooner. After completion, leftover units
@@ -173,7 +186,8 @@ export default function Page() {
         </a>
         . If a buyer cannot click a live unit, the extra month starts before anyone signs. See{' '}
         <a href="/insights/interactive-floor-plan-vs-pdf">interactive floor plan versus a PDF</a>.
-        Size three to six extra months from your loan and run the calculator.
+        The extra month is still loan × rate ÷ 12 plus burn, on either clock. Size three to six
+        extra months from your loan and run the calculator.
       </p>
     </InsightsArticle>
   )
