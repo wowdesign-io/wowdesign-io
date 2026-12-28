@@ -102,9 +102,9 @@ export function insightsForHub(): InsightArticle[] {
 
 /** Body word counts from page.tsx (JSX stripped). Hub read time = body + answer + FAQs ÷ 200. */
 const INSIGHT_BODY_WORDS: Record<string, number> = {
-  'construction-loan-extra-month': 692,
+  'construction-loan-extra-month': 806,
   'construction-loan-presale-requirement': 747,
-  'digital-twin-pre-construction': 1082,
+  'digital-twin-pre-construction': 915,
   'follow-up-pre-construction-buyers': 515,
   'interactive-floor-plan-vs-pdf': 454,
   'sell-pre-construction-condos-faster': 1002,
@@ -137,7 +137,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'Monthly construction-loan interest is loan × rate ÷ 12. On a typical boutique $10M–$15M loan at about 8%, that is about $67k–$100k a month to the bank. A $12M loan at 8% is $80,000. Add marketing and ops on top. Three extra months at that size is $240k of interest before burn. Size it from your loan.',
     datePublished: '2026-09-08',
-    dateModified: '2026-12-21',
+    dateModified: '2026-12-28',
     ctaLead: 'Put your loan, rate, and monthly burn on the calculator.',
     ctaTitle: 'What does an extra month cost on your numbers?',
     takeaways: [
@@ -160,12 +160,12 @@ export const INSIGHTS: InsightArticle[] = [
       {
         label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
         url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
-        note: 'Interest reserve should cover interest through anticipated completion and sale. Opened 2026-12-21.',
+        note: 'Interest reserve should cover interest through anticipated completion and sale. Opened 2026-12-28.',
       },
       {
         label: 'FDIC RMS Manual, Construction and Land Development Lending',
         url: 'https://www.fdic.gov/risk-management-manual-examination-policies/construction-and-land-development-lending.pdf',
-        note: 'Examiners ask whether reserve extensions have a realistic completion date. Opened 2026-12-21.',
+        note: 'Examiners ask whether reserve extensions have a realistic completion date. Opened 2026-12-28.',
       },
     ],
     faqs: [
@@ -196,7 +196,7 @@ export const INSIGHTS: InsightArticle[] = [
     answer:
       'In pre-construction sales, a digital twin is the live building a buyer can walk on their phone before a brick is laid. Every unit. Live price. Live availability. Architects often mean a BIM model for the construction team. That is a different job, and mixing them leaves you with nothing a buyer can pick tonight.',
     datePublished: '2026-09-08',
-    dateModified: '2026-12-27',
+    dateModified: '2026-12-28',
     ctaLead: 'If buyers cannot pick a live unit, those months are already on the loan.',
     ctaTitle: 'What does waiting on a live unit cost you?',
     takeaways: [
@@ -219,12 +219,12 @@ export const INSIGHTS: InsightArticle[] = [
       {
         label: 'NIST, Framework for a Digital Twin in Manufacturing',
         url: 'https://www.nist.gov/publications/framework-digital-twin-manufacturing',
-        note: 'Engineering twin of a physical system. That is the construction and operations job, not a sales floor. Opened 2026-12-27.',
+        note: 'Engineering twin of a physical system. That is the construction and operations job, not a sales floor. Opened 2026-12-28.',
       },
       {
         label: 'OCC Comptroller’s Handbook, Commercial Real Estate Lending',
         url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf',
-        note: 'Presale requirements, bona fide deposits, limits on unsold speculative units. A construction model does not produce a qualifying contract. Opened 2026-12-27.',
+        note: 'Presale requirements, bona fide deposits, limits on unsold speculative units. A construction model does not produce a qualifying contract. Opened 2026-12-28.',
       },
     ],
     faqs: [
@@ -276,11 +276,11 @@ export const INSIGHTS: InsightArticle[] = [
     tag: 'Presale',
     h1: 'How many units do you need to pre-sell before a construction lender funds?',
     description:
-      'US construction lenders commonly want 50–70% of project revenue under qualifying contracts before they fund. That is a dollar line, not a unit count, and not Fannie Mae’s 50% test for unit-buyer mortgages.',
+      'US construction lenders commonly want 50–70% of project revenue under qualifying contracts before they fund. Count dollars, not a unit count. Your term sheet is the line.',
     answer:
       'US construction lenders commonly want 50–70% of project revenue under qualifying contracts before they fund. Count dollars from contracts the lender will take, not a round unit count. Fannie Mae’s 50% conveyed or under-contract test is for unit-buyer mortgages. It is not the construction draw.',
     datePublished: '2026-09-08',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-28',
     ctaLead: 'If the dollar line is still open, those months are already on the loan.',
     ctaTitle: 'Run the months against your construction loan.',
     takeaways: [
@@ -303,7 +303,7 @@ export const INSIGHTS: InsightArticle[] = [
       {
         label: 'Fannie Mae Selling Guide B4-2.2-03, Full Review for new condo projects',
         url: 'https://selling-guide.fanniemae.com/sel/b4-2.2-03/full-review-additional-eligibility-requirements-units-new-and-newly-converted-condo-projects',
-        note: '50% conveyed or under contract to principal-residence or second-home purchasers. Unit-buyer mortgages, not the construction draw. Opened 2026-12-07.',
+        note: '50% conveyed or under contract to principal-residence or second-home purchasers. Unit-buyer mortgages, not the construction draw. Opened 2026-12-28.',
       },
     ],
     faqs: [
